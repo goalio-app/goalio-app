@@ -55,7 +55,7 @@ setTimeout(async()=>{
   // filet de sécurité si le cron GitHub ne part pas : le premier push après 11h envoie le bilan et les paris du jour
   const hP=+now.toLocaleTimeString('fr-FR',{hour:'2-digit',hour12:false,timeZone:TZ}).slice(0,2);
   const doDaily=mode==='daily'||(mode==='push'&&hP>=11&&state.daily!==today0);
-  if(doDaily||mode==='results'){
+  if(doDaily||mode==='results'||(mode==='push'&&hP>=11)){
     const H=(data.history||[]).filter(r=>r&&r.length>=6&&(r[5]===1||r[5]===0));
     const keyOf=r=>'res|'+r[0]+'|'+r[1]+'|'+r[2];
     const fresh=H.filter(r=>!sent.has(keyOf(r))&&/fiable|fun/.test(String(r[4])));
@@ -88,8 +88,9 @@ setTimeout(async()=>{
     if(fresh.length||extra.length){
       let t='';
       if(fresh.length){
-        const ok=fresh.filter(r=>r[5]===1).length,order=[...fresh].sort((a,b)=>b[5]-a[5]||b[3]-a[3]);
-        t=`Hier : ${ok}/${fresh.length} ${ok/fresh.length>=.6?'✅':''}\n`+order.slice(0,4).map(r=>`${r[5]===1?'✅':'❌'} ${e(r[2])} · ${fx(r[3])}`).join('\n');
+        const order=[...fresh].sort((a,b)=>b[5]-a[5]||b[3]-a[3]);
+        const F=fresh.filter(r=>r[4]==='fiable'),U=fresh.filter(r=>r[4]==='fun'),w=a=>a.filter(r=>r[5]===1).length;
+        t=`Hier : ✅ ${w(F)}/${F.length} fiables`+(U.length?` · 🔥 ${w(U)}/${U.length} fun`:'')+`\n\n`+order.slice(0,4).map(r=>`${r[5]===1?'✅':'❌'} ${e(r[2])} · ${fx(r[3])}`).join('\n');
       }
       if(extra.length)t+=(t?'\n\n':'')+extra.join('\n');
       const tot=H.filter(r=>/fiable|fun/.test(String(r[4]))),tw=tot.filter(r=>r[5]===1).length;
