@@ -1,5 +1,5 @@
 {
- "daily": "28/11/2026",
+ "daily": "29/11/2026",
  "sent": [
   "lu|x1",
   "lu|x2",
@@ -80,6 +80,20 @@
    ],
    "ff": "Torino – Lazio",
    "ft": "Premier but avant la 15e minute"
+  },
+  "2026-11-29": {
+   "safe": [
+    "Sassuolo – Naples",
+    "Brighton – Newcastle",
+    "Everton – Liverpool"
+   ],
+   "fun": [
+    "Everton – Liverpool",
+    "Lyon – Monaco",
+    "Brighton – Newcastle"
+   ],
+   "ff": "Everton – Liverpool",
+   "ft": "Mi-temps Liverpool / fin Liverpool"
   }
  }
 }
