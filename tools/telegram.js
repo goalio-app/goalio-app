@@ -58,7 +58,7 @@ setTimeout(async()=>{
   if(doDaily||mode==='results'||(mode==='push'&&hP>=11)){
     const H=(data.history||[]).filter(r=>r&&r.length>=6&&(r[5]===1||r[5]===0));
     const keyOf=r=>'res|'+r[0]+'|'+r[1]+'|'+r[2];
-    const fresh=H.filter(r=>!sent.has(keyOf(r))&&/fiable|fun/.test(String(r[4])));
+    const fresh=H.filter(r=>!sent.has(keyOf(r))&&/fiable|fun/.test(String(r[4]))&&r[0]<isoT);
     const extra=[],marks=[];
     // pari fun du jour et combinés
     Object.entries(state.combos).forEach(([d,c])=>{
