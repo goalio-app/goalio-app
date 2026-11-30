@@ -1,5 +1,5 @@
 {
- "daily": "29/11/2026",
+ "daily": "30/11/2026",
  "sent": [
   "lu|x1",
   "lu|x2",
@@ -103,7 +103,32 @@
   "lv|e9|2026-11-29T14:40:00Z",
   "lv|s7|2026-11-29T16:29:01Z",
   "lu|i7",
-  "lu|s8"
+  "lu|s8",
+  "res|2026-11-29|Udinese – Fiorentina|Fiorentina marque",
+  "res|2026-11-29|Udinese – Fiorentina|Plus de 3,5 buts",
+  "res|2026-11-29|Everton – Liverpool|Liverpool marque",
+  "res|2026-11-29|Everton – Liverpool|Mi-temps Liverpool / fin Liverpool",
+  "res|2026-11-29|Valence – Osasuna|Moins de 3,5 buts",
+  "res|2026-11-29|Valence – Osasuna|Premier but avant la 15e minute",
+  "res|2026-11-29|Auxerre – Marseille|Auxerre ou Marseille",
+  "res|2026-11-29|Auxerre – Marseille|Marseille gagne et plus de 2,5 buts",
+  "res|2026-11-29|Sassuolo – Naples|Naples marque",
+  "res|2026-11-29|Sassuolo – Naples|Mi-temps Naples / fin Naples",
+  "res|2026-11-29|Brighton – Newcastle|Brighton ou nul",
+  "res|2026-11-29|Brighton – Newcastle|Brighton gagne sans encaisser",
+  "res|2026-11-29|Crystal Palace – Hull City|Crystal Palace marque",
+  "res|2026-11-29|Crystal Palace – Hull City|Mi-temps Crystal Palace / fin Crystal Palace",
+  "res|2026-11-29|Fulham – Bournemouth|Moins de 3,5 buts",
+  "res|2026-11-29|Fulham – Bournemouth|Exactement 2 buts",
+  "res|2026-11-29|Sunderland – Tottenham|Moins de 3,5 buts",
+  "res|2026-11-29|Sunderland – Tottenham|Premier but avant la 15e minute",
+  "res|2026-11-29|Fribourg – RB Leipzig|But en 1re mi-temps",
+  "res|2026-11-29|Fribourg – RB Leipzig|Plus de 3,5 buts",
+  "res|2026-11-29|Deportivo La Corogne – FC Barcelone|Victoire FC Barcelone",
+  "res|2026-11-29|Deportivo La Corogne – FC Barcelone|FC Barcelone gagne et les deux équipes marquent",
+  "res|2026-11-29|Toulouse – Rennes|Toulouse ou Rennes",
+  "res|2026-11-29|Toulouse – Rennes|Plus de 3,5 buts",
+  "cb|2026-11-29"
  ],
  "combos": {
   "2026-11-27": {
@@ -146,6 +171,20 @@
    ],
    "ff": "Everton – Liverpool",
    "ft": "Mi-temps Liverpool / fin Liverpool"
+  },
+  "2026-11-30": {
+   "safe": [
+    "Espanyol – Getafe",
+    "Lecce – Atalanta",
+    "Cagliari – AC Milan"
+   ],
+   "fun": [
+    "Cagliari – AC Milan",
+    "Lecce – Atalanta",
+    "Espanyol – Getafe"
+   ],
+   "ff": "Cagliari – AC Milan",
+   "ft": "Mi-temps AC Milan / fin AC Milan"
   }
  }
 }
