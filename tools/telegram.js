@@ -105,7 +105,7 @@ setTimeout(async()=>{
       let sure=null,fun=null;today.forEach(m=>{const p=C.picks(m);if(!sure||p.fia.p>sure.x.p)sure={m,x:p.fia};if(!fun||p.fun.p>fun.x.p)fun={m,x:p.fun}});
       const soir=today.every(m=>+hm(m.k).slice(0,2)>=18);
       const mo=data.montante,st=mo&&mo.steps&&mo.steps[mo.steps.length-1];
-      let t=`${pickv(['Salut à tous','Hello','Salut la team'],today0)} ⚽ ${today.length} matchs ${soir?'ce soir':'aujourd\'hui'}.\n\n`;
+      let t=`${pickv(['Salut à tous','Hello','Salut la team'],today0)} ⚽ ${today.length} match${today.length>1?"s":""} ${soir?'ce soir':'aujourd\'hui'}.\n\n`;
       t+=`✅ <b>${e(sure.x.t)}</b> · ${fx(sure.x.o)}\n<i>${short(sure.m)}, ${hm(sure.m.k)}</i>\n\n`;
       t+=`🔥 <b>${e(fun.x.t)}</b> · ${fx(fun.x.o)}\n<i>${short(fun.m)}, ${hm(fun.m.k)}</i>`;
       if(st&&st[4]==null&&st[0]===now.toISOString().slice(0,10))t+=`\n\n📈 Montante : ${e(st[2])} · ${fx(st[3])}`;
