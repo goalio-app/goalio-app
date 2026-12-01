@@ -683,12 +683,16 @@ function renderCombos(){
   };
   $('cgrid').innerHTML=card(safe,'s','Combiné fiable')+card(fun,'f','Combiné fun')+card(pl.slice(0,3),'p','Combiné buteurs');
 }
+// montante : on repart de zéro (mise de départ, étape 1) dès qu'une étape est perdue
+function montRun(mo){const L=[];mo.steps.forEach((x,i)=>{if(x[4]===0)L.push(i)});const last=L.length?L[L.length-1]:-1,prev=L.length>1?L[L.length-2]:-1;return{run:mo.steps.slice(last+1),lost:last>=0?mo.steps[last]:null,lostAt:last-prev}}
 function renderMont(){
-  const mo=D.montante||{start:10,target:200,steps:[]};let bank=mo.start,alive=true;
-  mo.steps.forEach(s=>{if(s[4]===1)bank*=s[3];else if(s[4]===0){alive=false}});
-  const pct=Math.min(100,bank/mo.target*100);
-  $('mont').innerHTML=`<div class="gauge"><div class="v">${fx(bank).replace(',00','')} €<span> / ${mo.target} €</span></div><div class="track"><i style="width:${pct}%"></i></div><p>${alive?`Étape ${mo.steps.length} en cours. Encore ${Math.max(0,Math.ceil(Math.log(mo.target/bank)/Math.log(1.3)))} étapes environ à 1,30 pour atteindre l'objectif.`:'Montante perdue : on en relance une nouvelle à la prochaine mise à jour.'}</p></div>
-  <div class="stp">${mo.steps.slice().reverse().map((s,i)=>`<div class="sp"><span class="n">${mo.steps.length-i}</span><div><strong>${esc(s[2])} · ${fx(s[3])}</strong><span>${esc(s[1])} · ${esc(dl(new Date(s[0]+'T12:00:00')))}</span></div><em class="${s[4]===1?'w':s[4]===0?'l':'q'}">${s[4]===1?'Gagné':s[4]===0?'Perdu':'À jouer'}</em></div>`).join('')}</div>`;
+  const mo=D.montante||{start:10,target:200,steps:[]},R=montRun(mo);let bank=mo.start;
+  R.run.forEach(x=>{if(x[4]===1)bank*=x[3]});
+  const pct=Math.min(100,bank/mo.target*100),cur=R.run.find(x=>x[4]==null);
+  const msg=!R.run.length?`Nouvelle montante : on repart à ${mo.start} €, première étape à la prochaine mise à jour.`:cur?`Étape ${R.run.indexOf(cur)+1} en cours. Encore ${Math.max(0,Math.ceil(Math.log(mo.target/bank)/Math.log(1.3)))} étapes environ à 1,30 pour atteindre l'objectif.`:`Étape ${R.run.length} gagnée. Prochaine étape à la prochaine mise à jour.`;
+  const prev=R.lost?`<p class="lead">Montante précédente perdue à l'étape ${R.lostAt} (${esc(R.lost[2])}, ${esc(R.lost[1])}). On est reparti de zéro.</p>`:'';
+  $('mont').innerHTML=`<div class="gauge"><div class="v">${fx(bank).replace(',00','')} €<span> / ${mo.target} €</span></div><div class="track"><i style="width:${pct}%"></i></div><p>${msg}</p></div>
+  <div class="stp">${R.run.slice().reverse().map((x,i)=>`<div class="sp"><span class="n">${R.run.length-i}</span><div><strong>${esc(x[2])} · ${fx(x[3])}</strong><span>${esc(x[1])} · ${esc(dl(new Date(x[0]+'T12:00:00')))}</span></div><em class="${x[4]===1?'w':'q'}">${x[4]===1?'Gagné':'À jouer'}</em></div>`).join('')}</div>${prev}`;
 }
 function renderBilan(){
   const H=D.history||[];
@@ -702,9 +706,9 @@ function renderTickets(){
   const d0=fut.length?dk(fut[0].k):null,td=fut.filter(m=>dk(m.k)===d0);
   let s=null,f=null;
   td.forEach(m=>{const p=picks(m);if(!s||p.fia.p>s.x.p)s={m,x:p.fia};if(!f||p.fun.p>f.x.p)f={m,x:p.fun}});
-  const mo=D.montante,st=mo&&mo.steps[mo.steps.length-1];
+  const mo=D.montante,R=mo?montRun(mo):{run:[]},st=R.run.length&&R.run[R.run.length-1][4]==null?R.run[R.run.length-1]:null;
   const t=(c,lab,o)=>o?`<div class="tk ${c}" role="button" tabindex="0" data-m="${esc(o.m.id)}"><small>${lab}</small><strong>${esc(o.x.t)}<span>${esc(o.m.h)} – ${esc(o.m.a)} · ${esc(dl(o.m.k))} ${tm(o.m.k)}</span></strong><b>${fx(o.x.o)}</b></div>`:'';
-  $('tickets').innerHTML=t('s','Le prono sûr',s)+t('f','Le coup fun',f)+(st?`<div class="tk m"><small>Montante · étape ${mo.steps.length}</small><strong>${esc(st[2])}<span>${esc(st[1])}</span></strong><b>${fx(st[3])}</b></div>`:'');
+  $('tickets').innerHTML=t('s','Le prono sûr',s)+t('f','Le coup fun',f)+(st?`<div class="tk m"><small>Montante · étape ${R.run.length}</small><strong>${esc(st[2])}<span>${esc(st[1])}</span></strong><b>${fx(st[3])}</b></div>`:'');
 }
 function openDrawer(id){
   const m=MA.find(x=>x.id===id);if(!m)return;
