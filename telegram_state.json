@@ -1,5 +1,5 @@
 {
- "daily": "30/11/2026",
+ "daily": "01/12/2026",
  "sent": [
   "lu|x1",
   "lu|x2",
@@ -132,7 +132,16 @@
   "lu|t4",
   "lv|i9|2026-11-30T18:38Z",
   "lu|i10",
-  "lu|s10"
+  "lu|s10",
+  "res|2026-11-30|Lecce – Atalanta|Atalanta marque",
+  "res|2026-11-30|Lecce – Atalanta|Atalanta gagne et plus de 2,5 buts",
+  "res|2026-11-30|Cagliari – AC Milan|AC Milan ou nul",
+  "res|2026-11-30|Cagliari – AC Milan|Mi-temps AC Milan / fin AC Milan",
+  "res|2026-11-30|Espanyol – Getafe|Moins de 3,5 buts",
+  "res|2026-11-30|Espanyol – Getafe|Espanyol gagne sans encaisser",
+  "cb|2026-11-30",
+  "mo|2026-11-29|2",
+  "mo|2026-11-30|3"
  ],
  "combos": {
   "2026-11-27": {
