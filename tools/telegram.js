@@ -54,8 +54,8 @@ setTimeout(async()=>{
    }}
   // filet de sécurité si le cron GitHub ne part pas : le premier push après 11h envoie le bilan et les paris du jour
   const hP=+now.toLocaleTimeString('fr-FR',{hour:'2-digit',hour12:false,timeZone:TZ}).slice(0,2);
-  const doDaily=mode==='daily'||(mode==='push'&&hP>=11&&state.daily!==today0);
-  if(doDaily||mode==='results'||(mode==='push'&&hP>=11)){
+  const doDaily=mode==='daily'||(mode==='push'&&hP>=10&&state.daily!==today0);
+  if(doDaily||mode==='results'||(mode==='push'&&hP>=10)){
     const H=(data.history||[]).filter(r=>r&&r.length>=6&&(r[5]===1||r[5]===0));
     const keyOf=r=>'res|'+r[0]+'|'+r[1]+'|'+r[2];
     const fresh=H.filter(r=>!sent.has(keyOf(r))&&/fiable|fun/.test(String(r[4]))&&r[0]<isoT);
