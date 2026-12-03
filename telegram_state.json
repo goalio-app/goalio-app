@@ -1,5 +1,5 @@
 {
- "daily": "02/12/2026",
+ "daily": "03/12/2026",
  "sent": [
   "lu|x1",
   "lu|x2",
@@ -148,7 +148,29 @@
   "mo|2026-12-01|4",
   "lu|e16",
   "lu|e18",
-  "lu|e19"
+  "lu|e19",
+  "res|2026-12-02|Real Sociedad – Real Madrid|Real Sociedad ou Real Madrid",
+  "res|2026-12-02|Real Sociedad – Real Madrid|Real Madrid gagne et les deux équipes marquent",
+  "res|2026-12-02|Chelsea – Crystal Palace|Chelsea ou nul",
+  "res|2026-12-02|Chelsea – Crystal Palace|Plus de 3,5 buts",
+  "res|2026-12-02|Hull City – Nottingham Forest|Nottingham Forest marque",
+  "res|2026-12-02|Liverpool – Sunderland|Liverpool ou Sunderland",
+  "res|2026-12-02|Liverpool – Sunderland|Plus de 3,5 buts",
+  "res|2026-12-02|Manchester City – Leeds|Manchester City marque",
+  "res|2026-12-02|Manchester City – Leeds|Manchester City gagne par 2 buts d'écart ou plus",
+  "res|2026-12-02|Hull City – Nottingham Forest|Premier but avant la 15e minute",
+  "res|2026-12-02|Aston Villa – Everton|Aston Villa marque",
+  "res|2026-12-02|Aston Villa – Everton|Mi-temps Aston Villa / fin Aston Villa",
+  "res|2026-12-02|Bournemouth – Brighton|Moins de 3,5 buts",
+  "res|2026-12-02|Bournemouth – Brighton|Bournemouth gagne et plus de 2,5 buts",
+  "res|2026-12-02|Brentford – Arsenal|Moins de 3,5 buts",
+  "res|2026-12-02|Brentford – Arsenal|Arsenal gagne sans encaisser",
+  "res|2026-12-02|Newcastle – Manchester United|Plus de 1,5 buts",
+  "res|2026-12-02|Newcastle – Manchester United|Plus de 3,5 buts",
+  "res|2026-12-02|FC Barcelone – Atlético Madrid|FC Barcelone gagne (remboursé si nul)",
+  "res|2026-12-02|FC Barcelone – Atlético Madrid|FC Barcelone gagne et les deux équipes marquent",
+  "cb|2026-12-02",
+  "mo|2026-12-02|5"
  ],
  "combos": {
   "2026-11-27": {
