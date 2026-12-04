@@ -1,5 +1,5 @@
 {
- "daily": "03/12/2026",
+ "daily": "04/12/2026",
  "sent": [
   "lu|x1",
   "lu|x2",
@@ -241,6 +241,20 @@
     "Chelsea – Crystal Palace"
    ],
    "ff": "Hull City – Nottingham Forest",
+   "ft": "Premier but avant la 15e minute"
+  },
+  "2026-12-04": {
+   "safe": [
+    "Toulouse – PSG",
+    "Bologne – AS Roma",
+    "Bayern Munich – Paderborn"
+   ],
+   "fun": [
+    "Alavés – Espanyol",
+    "Bologne – AS Roma",
+    "Toulouse – PSG"
+   ],
+   "ff": "Alavés – Espanyol",
    "ft": "Premier but avant la 15e minute"
   }
  }
