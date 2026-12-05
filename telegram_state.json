@@ -175,7 +175,17 @@
   "res|2026-12-03|Tottenham – Fulham|Tottenham marque",
   "res|2026-12-03|Tottenham – Fulham|Mi-temps Tottenham / fin Tottenham",
   "mo|2026-12-03|6",
-  "lu|s13"
+  "lu|s13",
+  "res|2026-12-04|Bayern Munich – Paderborn|Victoire Bayern Munich",
+  "res|2026-12-04|Bayern Munich – Paderborn|Bayern Munich gagne et les deux équipes marquent",
+  "res|2026-12-04|Bologne – AS Roma|AS Roma marque",
+  "res|2026-12-04|Bologne – AS Roma|AS Roma gagne sans encaisser",
+  "res|2026-12-04|Toulouse – PSG|Toulouse ou PSG",
+  "res|2026-12-04|Toulouse – PSG|PSG gagne et les deux équipes marquent",
+  "res|2026-12-04|Alavés – Espanyol|Moins de 3,5 buts",
+  "res|2026-12-04|Alavés – Espanyol|Premier but avant la 15e minute",
+  "cb|2026-12-04",
+  "mo|2026-12-04|7"
  ],
  "combos": {
   "2026-11-27": {
