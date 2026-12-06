@@ -9226,51 +9226,41 @@
    1.34,
    "fiable",
    0
+  ],
+  [
+   "2026-12-06",
+   "Schalke 04 – Dortmund",
+   "Dortmund ou nul",
+   1.28,
+   "fiable",
+   1
+  ],
+  [
+   "2026-12-06",
+   "Schalke 04 – Dortmund",
+   "Dortmund gagne par 2 buts d'écart ou plus",
+   3.04,
+   "fun",
+   0
+  ],
+  [
+   "2026-12-06",
+   "Athletic Bilbao – Real Madrid",
+   "Real Madrid gagne sans encaisser",
+   3.12,
+   "fun",
+   0
+  ],
+  [
+   "2026-12-06",
+   "Everton – Fulham",
+   "Premier but avant la 15e minute",
+   3.07,
+   "fun",
+   0
   ]
  ],
  "published": {
-  "e28": {
-   "match": "Everton – Fulham",
-   "kickoff": "2026-12-06T14:00:00.000Z",
-   "fia": [
-    "Moins de 3,5 buts",
-    1.34,
-    0.768
-   ],
-   "fun": [
-    "Premier but avant la 15e minute",
-    3.07,
-    0.335
-   ]
-  },
-  "g17": {
-   "match": "Schalke 04 – Dortmund",
-   "kickoff": "2026-12-06T14:30:00.000Z",
-   "fia": [
-    "Dortmund ou nul",
-    1.28,
-    0.805
-   ],
-   "fun": [
-    "Dortmund gagne par 2 buts d'écart ou plus",
-    3.04,
-    0.339
-   ]
-  },
-  "s19": {
-   "match": "Athletic Bilbao – Real Madrid",
-   "kickoff": "2026-12-06T15:15:00.000Z",
-   "fia": [
-    "Real Madrid gagne (remboursé si nul)",
-    1.34,
-    0.771
-   ],
-   "fun": [
-    "Real Madrid gagne sans encaisser",
-    3.12,
-    0.33
-   ]
-  },
   "f17": {
    "match": "Rennes – Brest",
    "kickoff": "2026-12-06T16:15:00.000Z",
@@ -9437,7 +9427,7 @@
   ]
  },
  "_sync": {
-  "t": "2026-12-06T16:44Z",
+  "t": "2026-12-06T17:43Z",
   "github": "OK (dépôt déjà cloné ; git pull --rebase origin main réussi)"
  }
 }
