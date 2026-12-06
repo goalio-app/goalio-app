@@ -1,5 +1,5 @@
 {
- "daily": "05/12/2026",
+ "daily": "06/12/2026",
  "sent": [
   "lu|x1",
   "lu|x2",
@@ -298,6 +298,20 @@
    ],
    "ff": "Nottingham Forest – Brighton",
    "ft": "Premier but avant la 15e minute"
+  },
+  "2026-12-06": {
+   "safe": [
+    "Juventus – Udinese",
+    "Elversberg – Stuttgart",
+    "Genoa – Torino"
+   ],
+   "fun": [
+    "AC Milan – Parme",
+    "Schalke 04 – Dortmund",
+    "Elversberg – Stuttgart"
+   ],
+   "ff": "AC Milan – Parme",
+   "ft": "Plus de 3,5 buts"
   }
  }
 }
