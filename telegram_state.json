@@ -242,7 +242,15 @@
   "res|2026-12-06|Juventus – Udinese|Plus de 3,5 buts",
   "res|2026-12-06|Getafe – Valence|Getafe ou nul",
   "res|2026-12-06|Getafe – Valence|Exactement 2 buts",
-  "mo|2026-12-06|8"
+  "mo|2026-12-06|8",
+  "res|2026-12-06|AC Milan – Parme|Victoire AC Milan",
+  "res|2026-12-06|AC Milan – Parme|Plus de 3,5 buts",
+  "res|2026-12-06|Marseille – Nice|But en 1re mi-temps",
+  "res|2026-12-06|Marseille – Nice|Marseille gagne et plus de 2,5 buts",
+  "res|2026-12-06|Atlético Madrid – Betis|Plus de 1,5 buts",
+  "res|2026-12-06|Atlético Madrid – Betis|Atlético Madrid gagne et les deux équipes marquent",
+  "cb|2026-12-06",
+  "mo|2026-12-06|9"
  ],
  "combos": {
   "2026-11-27": {
