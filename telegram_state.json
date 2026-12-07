@@ -1,5 +1,5 @@
 {
- "daily": "06/12/2026",
+ "daily": "07/12/2026",
  "sent": [
   "lu|x1",
   "lu|x2",
@@ -216,7 +216,33 @@
   "lu|i18",
   "lu|f18",
   "lu|s21",
-  "lv|i18|2026-12-06T20:50Z"
+  "lv|i18|2026-12-06T20:50Z",
+  "res|2026-12-06|Genoa – Torino|Moins de 3,5 buts",
+  "res|2026-12-06|Genoa – Torino|Premier but avant la 15e minute",
+  "res|2026-12-06|Osasuna – Elche|Osasuna marque",
+  "res|2026-12-06|Osasuna – Elche|Premier but avant la 15e minute",
+  "res|2026-12-06|Lazio – Atalanta|Lazio marque",
+  "res|2026-12-06|Lazio – Atalanta|Plus de 3,5 buts",
+  "res|2026-12-06|Troyes – Lyon|Lyon ou nul",
+  "res|2026-12-06|Troyes – Lyon|Mi-temps Lyon / fin Lyon",
+  "res|2026-12-06|Newcastle – Sunderland|Newcastle ou nul",
+  "res|2026-12-06|Newcastle – Sunderland|Newcastle gagne et plus de 2,5 buts",
+  "res|2026-12-06|Everton – Fulham|Moins de 3,5 buts",
+  "res|2026-12-06|Schalke 04 – Dortmund|Dortmund ou nul",
+  "res|2026-12-06|Schalke 04 – Dortmund|Dortmund gagne par 2 buts d'écart ou plus",
+  "res|2026-12-06|Athletic Bilbao – Real Madrid|Real Madrid gagne sans encaisser",
+  "res|2026-12-06|Everton – Fulham|Premier but avant la 15e minute",
+  "res|2026-12-06|Rennes – Brest|Rennes marque",
+  "res|2026-12-06|Rennes – Brest|Mi-temps Rennes / fin Rennes",
+  "res|2026-12-06|Elversberg – Stuttgart|Stuttgart marque",
+  "res|2026-12-06|Elversberg – Stuttgart|Stuttgart gagne et plus de 2,5 buts",
+  "res|2026-12-06|Tottenham – Arsenal|Moins de 3,5 buts",
+  "res|2026-12-06|Tottenham – Arsenal|Arsenal gagne sans encaisser",
+  "res|2026-12-06|Juventus – Udinese|Juventus gagne (remboursé si nul)",
+  "res|2026-12-06|Juventus – Udinese|Plus de 3,5 buts",
+  "res|2026-12-06|Getafe – Valence|Getafe ou nul",
+  "res|2026-12-06|Getafe – Valence|Exactement 2 buts",
+  "mo|2026-12-06|8"
  ],
  "combos": {
   "2026-11-27": {
@@ -329,6 +355,20 @@
    ],
    "ff": "AC Milan – Parme",
    "ft": "Plus de 3,5 buts"
+  },
+  "2026-12-07": {
+   "safe": [
+    "Séville – Málaga",
+    "Fiorentina – Cagliari",
+    "Venise – Sassuolo"
+   ],
+   "fun": [
+    "Venise – Sassuolo",
+    "Fiorentina – Cagliari",
+    "Séville – Málaga"
+   ],
+   "ff": "Venise – Sassuolo",
+   "ft": "Premier but avant la 15e minute"
   }
  }
 }
