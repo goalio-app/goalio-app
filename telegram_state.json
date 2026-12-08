@@ -1,5 +1,5 @@
 {
- "daily": "07/12/2026",
+ "daily": "08/12/2026",
  "sent": [
   "lu|x1",
   "lu|x2",
@@ -251,7 +251,10 @@
   "res|2026-12-06|Atlético Madrid – Betis|Atlético Madrid gagne et les deux équipes marquent",
   "cb|2026-12-06",
   "mo|2026-12-06|9",
-  "lu|s22"
+  "lu|s22",
+  "res|2026-12-07|Venise – Sassuolo|Moins de 3,5 buts",
+  "res|2026-12-07|Venise – Sassuolo|Premier but avant la 15e minute",
+  "mo|2026-12-07|10"
  ],
  "combos": {
   "2026-11-27": {
@@ -378,6 +381,20 @@
    ],
    "ff": "Venise – Sassuolo",
    "ft": "Premier but avant la 15e minute"
+  },
+  "2026-12-08": {
+   "safe": [
+    "AS Roma – Sporting",
+    "Naples – Club Bruges",
+    "Villarreal – Sabah"
+   ],
+   "fun": [
+    "Naples – Club Bruges",
+    "AS Roma – Sporting",
+    "Viking – Feyenoord"
+   ],
+   "ff": "Naples – Club Bruges",
+   "ft": "Mi-temps Naples / fin Naples"
   }
  }
 }
