@@ -259,7 +259,17 @@
   "res|2026-12-07|Fiorentina – Cagliari|Fiorentina gagne et plus de 2,5 buts",
   "res|2026-12-07|Séville – Málaga|Séville gagne (remboursé si nul)",
   "res|2026-12-07|Séville – Málaga|Plus de 3,5 buts",
-  "cb|2026-12-07"
+  "cb|2026-12-07",
+  "lu|u3",
+  "lu|u4",
+  "lu|u5",
+  "lu|u6",
+  "lu|u7",
+  "lu|u8",
+  "lu|u9",
+  "chg|u3|2026-12-08T19:48Z",
+  "chg|u5|2026-12-08T19:48Z",
+  "chg|u6|2026-12-08T19:48Z"
  ],
  "combos": {
   "2026-11-27": {
