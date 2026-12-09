@@ -1,5 +1,5 @@
 {
- "daily": "08/12/2026",
+ "daily": "09/12/2026",
  "sent": [
   "lu|x1",
   "lu|x2",
@@ -269,7 +269,28 @@
   "lu|u9",
   "chg|u3|2026-12-08T19:48Z",
   "chg|u5|2026-12-08T19:48Z",
-  "chg|u6|2026-12-08T19:48Z"
+  "chg|u6|2026-12-08T19:48Z",
+  "res|2026-12-08|Viking – Feyenoord|Viking marque",
+  "res|2026-12-08|Viking – Feyenoord|Plus de 3,5 buts",
+  "res|2026-12-08|Villarreal – Sabah|Victoire Villarreal",
+  "res|2026-12-08|Villarreal – Sabah|Villarreal gagne et les deux équipes marquent",
+  "res|2026-12-08|AEK Athènes – Galatasaray|Moins de 3,5 buts",
+  "res|2026-12-08|AEK Athènes – Galatasaray|Premier but avant la 15e minute",
+  "res|2026-12-08|AS Roma – Sporting|AS Roma ou nul",
+  "res|2026-12-08|AS Roma – Sporting|AS Roma gagne et les deux équipes marquent",
+  "res|2026-12-08|Aston Villa – PSG|PSG marque",
+  "res|2026-12-08|Aston Villa – PSG|Mi-temps PSG / fin PSG",
+  "res|2026-12-08|FC Barcelone – Manchester City|Plus de 1,5 buts",
+  "res|2026-12-08|FC Barcelone – Manchester City|FC Barcelone gagne et plus de 2,5 buts",
+  "res|2026-12-08|Bayern Munich – Slavia Prague|Victoire Bayern Munich",
+  "res|2026-12-08|Bayern Munich – Slavia Prague|Bayern Munich gagne et les deux équipes marquent",
+  "res|2026-12-08|Manchester United – RB Leipzig|Manchester United marque",
+  "res|2026-12-08|Manchester United – RB Leipzig|Manchester United gagne et plus de 2,5 buts",
+  "res|2026-12-08|Naples – Club Bruges|Naples marque",
+  "res|2026-12-08|Naples – Club Bruges|Plus de 3,5 buts",
+  "cb|2026-12-05",
+  "cb|2026-12-08",
+  "mo|2026-12-08|11"
  ],
  "combos": {
   "2026-11-27": {
@@ -355,20 +376,6 @@
    "ff": "Alavés – Espanyol",
    "ft": "Premier but avant la 15e minute"
   },
-  "2026-12-05": {
-   "safe": [
-    "Lens – Le Havre",
-    "Aston Villa – Crystal Palace",
-    "Naples – Lecce"
-   ],
-   "fun": [
-    "Nottingham Forest – Brighton",
-    "Monaco – Angers",
-    "Manchester United – Coventry"
-   ],
-   "ff": "Nottingham Forest – Brighton",
-   "ft": "Premier but avant la 15e minute"
-  },
   "2026-12-06": {
    "safe": [
     "Juventus – Udinese",
@@ -410,6 +417,20 @@
    ],
    "ff": "Naples – Club Bruges",
    "ft": "Mi-temps Naples / fin Naples"
+  },
+  "2026-12-09": {
+   "safe": [
+    "Slovan Bratislava – Shakhtar Donetsk",
+    "PSV – Atlético Madrid",
+    "Stuttgart – Lille"
+   ],
+   "fun": [
+    "Slovan Bratislava – Shakhtar Donetsk",
+    "Lens – Bodø/Glimt",
+    "PSV – Atlético Madrid"
+   ],
+   "ff": "Slovan Bratislava – Shakhtar Donetsk",
+   "ft": "Shakhtar Donetsk gagne par 2 buts d'écart ou plus"
   }
  }
 }
