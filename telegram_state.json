@@ -1,5 +1,5 @@
 {
- "daily": "09/12/2026",
+ "daily": "10/12/2026",
  "sent": [
   "lu|x1",
   "lu|x2",
@@ -306,7 +306,31 @@
   "lv|u15|2026-12-09T20:42Z",
   "lv|u16|2026-12-09T20:42Z",
   "lv|u17|2026-12-09T20:42Z",
-  "lv|u18|2026-12-09T20:42Z"
+  "lv|u18|2026-12-09T20:42Z",
+  "res|2026-12-09|Betis – Côme|Plus de 1,5 buts",
+  "res|2026-12-09|Betis – Côme|Plus de 3,5 buts",
+  "res|2026-12-09|Slovan Bratislava – Shakhtar Donetsk|Shakhtar Donetsk marque",
+  "res|2026-12-09|Slovan Bratislava – Shakhtar Donetsk|Shakhtar Donetsk gagne par 2 buts d'écart ou plus",
+  "res|2026-12-09|PSV – Atlético Madrid|Atlético Madrid marque",
+  "res|2026-12-09|PSV – Atlético Madrid|Atlético Madrid gagne et plus de 2,5 buts",
+  "res|2026-12-09|Dortmund – Inter|Dortmund ou Inter",
+  "res|2026-12-09|Dortmund – Inter|Plus de 3,5 buts",
+  "res|2026-12-09|Liverpool – Porto|Liverpool gagne (remboursé si nul)",
+  "res|2026-12-09|Liverpool – Porto|Liverpool gagne et les deux équipes marquent",
+  "res|2026-12-09|Stuttgart – Lille|Stuttgart marque",
+  "res|2026-12-09|Stuttgart – Lille|Mi-temps Stuttgart / fin Stuttgart",
+  "res|2026-12-09|Arsenal – Real Madrid|Plus de 1,5 buts",
+  "res|2026-12-09|Arsenal – Real Madrid|Exactement 2 buts",
+  "res|2026-12-09|LASK – Fenerbahçe|LASK ou Fenerbahçe",
+  "res|2026-12-09|LASK – Fenerbahçe|Plus de 3,5 buts",
+  "res|2026-12-09|Lens – Bodø/Glimt|Plus de 1,5 buts",
+  "res|2026-12-09|Lens – Bodø/Glimt|Plus de 3,5 buts",
+  "cb|2026-12-09",
+  "mo|2026-12-09|12",
+  "chg|x19|2026-12-10T10:55Z",
+  "chg|x20|2026-12-10T10:55Z",
+  "chg|x23|2026-12-10T10:55Z",
+  "chg|x25|2026-12-10T10:55Z"
  ],
  "combos": {
   "2026-11-27": {
@@ -447,6 +471,20 @@
    ],
    "ff": "Slovan Bratislava – Shakhtar Donetsk",
    "ft": "Shakhtar Donetsk gagne par 2 buts d'écart ou plus"
+  },
+  "2026-12-10": {
+   "safe": [
+    "Ararat-Arménie – NEC Nimègue",
+    "Levski Sofia – Lillestrøm",
+    "Salzbourg – Sparta Prague"
+   ],
+   "fun": [
+    "Ararat-Arménie – NEC Nimègue",
+    "Bournemouth – Viktoria Plzeň",
+    "Celje – Olympiacos"
+   ],
+   "ff": "Ararat-Arménie – NEC Nimègue",
+   "ft": "Plus de 3,5 buts"
   }
  }
 }
