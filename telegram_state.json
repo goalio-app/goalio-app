@@ -1,5 +1,5 @@
 {
- "daily": "10/12/2026",
+ "daily": "11/12/2026",
  "sent": [
   "lu|x1",
   "lu|x2",
@@ -372,7 +372,45 @@
   "lv|x33|2026-12-10T20:43Z",
   "lv|x34|2026-12-10T20:43Z",
   "lv|x35|2026-12-10T20:43Z",
-  "lv|x36|2026-12-10T20:43Z"
+  "lv|x36|2026-12-10T20:43Z",
+  "res|2026-12-10|AZ Alkmaar – Sturm Graz|AZ Alkmaar gagne (remboursé si nul)",
+  "res|2026-12-10|AZ Alkmaar – Sturm Graz|Plus de 3,5 buts",
+  "res|2026-12-10|Ararat-Arménie – NEC Nimègue|NEC Nimègue ou nul",
+  "res|2026-12-10|Ararat-Arménie – NEC Nimègue|Plus de 3,5 buts",
+  "res|2026-12-10|Hapoel Beer-Sheva – Juventus|Plus de 1,5 buts",
+  "res|2026-12-10|Hapoel Beer-Sheva – Juventus|Juventus gagne et les deux équipes marquent",
+  "res|2026-12-10|Jagiellonia Białystok – Crystal Palace|Crystal Palace marque",
+  "res|2026-12-10|Jagiellonia Białystok – Crystal Palace|Crystal Palace gagne par 2 buts d'écart ou plus",
+  "res|2026-12-10|Marseille – Celta Vigo|Moins de 3,5 buts",
+  "res|2026-12-10|Marseille – Celta Vigo|Mi-temps Marseille / fin Marseille",
+  "res|2026-12-10|Omonia Nicosie – Celtic|Plus de 1,5 buts",
+  "res|2026-12-10|Omonia Nicosie – Celtic|Plus de 3,5 buts",
+  "res|2026-12-10|Anderlecht – Hoffenheim|Plus de 1,5 buts",
+  "res|2026-12-10|Anderlecht – Hoffenheim|Plus de 3,5 buts",
+  "res|2026-12-10|Rennes – Dinamo Zagreb|Rennes marque",
+  "res|2026-12-10|Rennes – Dinamo Zagreb|Mi-temps Rennes / fin Rennes",
+  "res|2026-12-10|Celje – Olympiacos|Olympiacos marque",
+  "res|2026-12-10|Celje – Olympiacos|Olympiacos gagne et plus de 2,5 buts",
+  "res|2026-12-10|AC Milan – Sunderland|AC Milan ou nul",
+  "res|2026-12-10|AC Milan – Sunderland|AC Milan gagne sans encaisser",
+  "res|2026-12-10|Bournemouth – Viktoria Plzeň|Bournemouth ou Viktoria Plzeň",
+  "res|2026-12-10|Bournemouth – Viktoria Plzeň|Bournemouth gagne et les deux équipes marquent",
+  "res|2026-12-10|Leverkusen – Beşiktaş|Leverkusen gagne (remboursé si nul)",
+  "res|2026-12-10|Leverkusen – Beşiktaş|Leverkusen gagne et les deux équipes marquent",
+  "res|2026-12-10|Benfica – OFI Crète|But en 1re mi-temps",
+  "res|2026-12-10|Benfica – OFI Crète|Plus de 3,5 buts",
+  "res|2026-12-10|Lech Poznań – Ferencváros|Lech Poznań marque",
+  "res|2026-12-10|Lech Poznań – Ferencváros|Exactement 2 buts",
+  "res|2026-12-10|Levski Sofia – Lillestrøm|Levski Sofia marque",
+  "res|2026-12-10|Levski Sofia – Lillestrøm|Levski Sofia gagne sans encaisser",
+  "res|2026-12-10|Lyon – Union Saint-Gilloise|Moins de 3,5 buts",
+  "res|2026-12-10|Lyon – Union Saint-Gilloise|Lyon gagne et plus de 2,5 buts",
+  "res|2026-12-10|Real Sociedad – Torreense|Victoire Real Sociedad",
+  "res|2026-12-10|Real Sociedad – Torreense|Plus de 3,5 buts",
+  "res|2026-12-10|Salzbourg – Sparta Prague|Salzbourg marque",
+  "res|2026-12-10|Salzbourg – Sparta Prague|Salzbourg gagne et plus de 2,5 buts",
+  "cb|2026-12-10",
+  "mo|2026-12-10|13"
  ],
  "combos": {
   "2026-11-27": {
@@ -527,6 +565,20 @@
    ],
    "ff": "Ararat-Arménie – NEC Nimègue",
    "ft": "Plus de 3,5 buts"
+  },
+  "2026-12-11": {
+   "safe": [
+    "Auxerre – Toulouse",
+    "Udinese – Frosinone",
+    "Elche – Séville"
+   ],
+   "fun": [
+    "Elche – Séville",
+    "Auxerre – Toulouse",
+    "Udinese – Frosinone"
+   ],
+   "ff": "Elche – Séville",
+   "ft": "Premier but avant la 15e minute"
   }
  }
 }
