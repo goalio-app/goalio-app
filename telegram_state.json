@@ -1,5 +1,5 @@
 {
- "daily": "11/12/2026",
+ "daily": "12/12/2026",
  "sent": [
   "lu|x1",
   "lu|x2",
@@ -586,6 +586,20 @@
     "Udinese – Frosinone"
    ],
    "ff": "Elche – Séville",
+   "ft": "Premier but avant la 15e minute"
+  },
+  "2026-12-12": {
+   "safe": [
+    "Stuttgart – Union Berlin",
+    "Betis – Racing Santander",
+    "Málaga – FC Barcelone"
+   ],
+   "fun": [
+    "Lecce – Sassuolo",
+    "Le Havre – Le Mans",
+    "Villarreal – Rayo Vallecano"
+   ],
+   "ff": "Lecce – Sassuolo",
    "ft": "Premier but avant la 15e minute"
   }
  }
