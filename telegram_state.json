@@ -1,8 +1,6 @@
 {
  "daily": "13/12/2026",
  "sent": [
-  "lv|x2|2026-11-26T17:58:00Z",
-  "lu|x6",
   "lv|x9|2026-11-26T21:14:00Z",
   "res|2026-11-26|Dinamo Zagreb – Leverkusen|Plus de 1,5 buts",
   "res|2026-11-26|Dinamo Zagreb – Leverkusen|Leverkusen gagne sans encaisser",
@@ -500,7 +498,9 @@
   "res|2026-12-12|Betis – Racing Santander|Betis gagne sans encaisser",
   "mo|2026-12-12|14",
   "lu|i25",
-  "lv|i25|2026-12-13T11:43Z"
+  "lv|i25|2026-12-13T11:43Z",
+  "lu|s28",
+  "lv|i25|2026-12-13T12:47Z"
  ],
  "combos": {
   "2026-11-27": {
