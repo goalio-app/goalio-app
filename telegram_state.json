@@ -1,13 +1,6 @@
 {
  "daily": "13/12/2026",
  "sent": [
-  "lv|x9|2026-11-26T21:14:00Z",
-  "res|2026-11-26|Dinamo Zagreb – Leverkusen|Plus de 1,5 buts",
-  "res|2026-11-26|Dinamo Zagreb – Leverkusen|Leverkusen gagne sans encaisser",
-  "res|2026-11-26|Olympiacos – AC Milan|Olympiacos marque",
-  "res|2026-11-26|Olympiacos – AC Milan|Plus de 3,5 buts",
-  "res|2026-11-26|Beşiktaş – Hapoel Beer-Sheva|Plus de 1,5 buts",
-  "res|2026-11-26|Beşiktaş – Hapoel Beer-Sheva|Beşiktaş gagne et les deux équipes marquent",
   "res|2026-11-26|Viktoria Plzeň – Benfica|Benfica ou nul",
   "res|2026-11-26|Viktoria Plzeň – Benfica|Plus de 3,5 buts",
   "res|2026-11-26|Union Saint-Gilloise – Lech Poznań|Union Saint-Gilloise ou Lech Poznań",
@@ -500,7 +493,14 @@
   "lu|i25",
   "lv|i25|2026-12-13T11:43Z",
   "lu|s28",
-  "lv|i25|2026-12-13T12:47Z"
+  "lv|i25|2026-12-13T12:47Z",
+  "lu|f25",
+  "lu|e35",
+  "lu|e36",
+  "lu|e37",
+  "lu|i26",
+  "lu|g25",
+  "lv|s28|2026-12-13T13:47Z"
  ],
  "combos": {
   "2026-11-27": {
