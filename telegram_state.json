@@ -1,29 +1,6 @@
 {
  "daily": "13/12/2026",
  "sent": [
-  "lu|g6",
-  "lv|s3|2026-11-28T16:50:00Z",
-  "lu|f5",
-  "lu|f6",
-  "lu|i4",
-  "lu|s5",
-  "chg|i6|2026-11-29T10:54:00Z",
-  "chg|f8|2026-11-29T10:54:00Z",
-  "res|2026-11-28|Betis – Rayo Vallecano|Betis ou nul",
-  "res|2026-11-28|Betis – Rayo Vallecano|Betis gagne sans encaisser",
-  "res|2026-11-28|Frosinone – Parme|Frosinone ou nul",
-  "res|2026-11-28|Frosinone – Parme|Frosinone gagne et les deux équipes marquent",
-  "res|2026-11-28|Mayence – Union Berlin|Mayence gagne (remboursé si nul)",
-  "res|2026-11-28|Mayence – Union Berlin|Plus de 3,5 buts",
-  "res|2026-11-28|Hambourg – Bayern Munich|Plus de 1,5 buts",
-  "res|2026-11-28|Hambourg – Bayern Munich|Bayern Munich gagne et les deux équipes marquent",
-  "res|2026-11-28|Cologne – Elversberg|Cologne marque",
-  "res|2026-11-28|Cologne – Elversberg|Cologne gagne et plus de 2,5 buts",
-  "res|2026-11-28|Paderborn – Schalke 04|Moins de 3,5 buts",
-  "res|2026-11-28|Paderborn – Schalke 04|Exactement 2 buts",
-  "res|2026-11-28|Leeds – Coventry|Leeds gagne (remboursé si nul)",
-  "res|2026-11-28|Leeds – Coventry|Plus de 3,5 buts",
-  "res|2026-11-28|Manchester United – Brentford|Manchester United marque",
   "res|2026-11-28|Manchester United – Brentford|Mi-temps Manchester United / fin Manchester United",
   "res|2026-11-28|Málaga – Athletic Bilbao|Athletic Bilbao marque",
   "res|2026-11-28|Málaga – Athletic Bilbao|Athletic Bilbao gagne par 2 buts d'écart ou plus",
@@ -500,22 +477,32 @@
   "lu|e38",
   "lu|g26",
   "lv|g25|2026-12-13T15:41Z",
-  "lv|s29|2026-12-13T15:41Z"
+  "lv|s29|2026-12-13T15:41Z",
+  "res|2026-11-26|Hoffenheim – Sturm Graz|Hoffenheim ou Sturm Graz",
+  "res|2026-11-26|Hoffenheim – Sturm Graz|Hoffenheim gagne et les deux équipes marquent",
+  "res|2026-11-26|Sparta Prague – AZ Alkmaar|But en 1re mi-temps",
+  "res|2026-11-26|Sparta Prague – AZ Alkmaar|Mi-temps AZ Alkmaar / fin AZ Alkmaar",
+  "res|2026-11-26|Fribourg – Twente|Plus de 1,5 buts",
+  "res|2026-11-26|Fribourg – Twente|Plus de 3,5 buts",
+  "res|2026-11-27|Werder Brême – Gladbach|Werder Brême marque",
+  "res|2026-11-27|Werder Brême – Gladbach|Plus de 3,5 buts",
+  "res|2026-11-27|Brest – Paris FC|Moins de 3,5 buts",
+  "res|2026-11-27|Brest – Paris FC|Mi-temps Paris FC / fin Paris FC",
+  "res|2026-11-27|Venise – Bologne|Moins de 3,5 buts",
+  "res|2026-11-27|Venise – Bologne|Bologne gagne sans encaisser",
+  "res|2026-11-27|Nottingham Forest – Chelsea|Nottingham Forest ou Chelsea",
+  "res|2026-11-27|Nottingham Forest – Chelsea|Exactement 2 buts",
+  "res|2026-11-27|Levante – Racing Santander|Levante marque",
+  "res|2026-11-27|Levante – Racing Santander|Levante gagne et plus de 2,5 buts",
+  "cb|2026-11-27",
+  "mo|2026-11-27|0",
+  "lu|i27",
+  "lu|s30",
+  "lv|s29|2026-12-13T16:43Z",
+  "lv|e38|2026-12-13T16:43Z",
+  "lv|g26|2026-12-13T16:43Z"
  ],
  "combos": {
-  "2026-11-27": {
-   "safe": [
-    "Werder Brême – Gladbach",
-    "Levante – Racing Santander",
-    "Venise – Bologne"
-   ],
-   "fun": [
-    "Brest – Paris FC",
-    "Nottingham Forest – Chelsea",
-    "Werder Brême – Gladbach"
-   ],
-   "ff": "Brest – Paris FC"
-  },
   "2026-11-28": {
    "safe": [
     "Frosinone – Parme",
