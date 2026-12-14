@@ -1,8 +1,6 @@
 {
  "daily": "14/12/2026",
  "sent": [
-  "res|2026-12-08|Villarreal – Sabah|Villarreal gagne et les deux équipes marquent",
-  "res|2026-12-08|AEK Athènes – Galatasaray|Moins de 3,5 buts",
   "res|2026-12-08|AEK Athènes – Galatasaray|Premier but avant la 15e minute",
   "res|2026-12-08|AS Roma – Sporting|AS Roma ou nul",
   "res|2026-12-08|AS Roma – Sporting|AS Roma gagne et les deux équipes marquent",
@@ -500,7 +498,9 @@
   "lu|i29",
   "lv|i29|2026-12-14T18:42Z",
   "res|2026-12-08|Viking – Feyenoord|Viking marque",
-  "lv|e40|2026-12-14T20:40Z"
+  "lv|e40|2026-12-14T20:40Z",
+  "res|2026-12-08|Viking – Feyenoord|Plus de 3,5 buts",
+  "res|2026-12-08|Villarreal – Sabah|Victoire Villarreal"
  ],
  "combos": {
   "2026-12-08": {
