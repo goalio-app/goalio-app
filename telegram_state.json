@@ -1,19 +1,6 @@
 {
  "daily": "14/12/2026",
  "sent": [
-  "cb|2026-12-05",
-  "cb|2026-12-08",
-  "mo|2026-12-08|11",
-  "lu|u10",
-  "lv|u10|2026-12-09T18:40Z",
-  "lu|u12",
-  "lu|u13",
-  "lu|u14",
-  "lu|u15",
-  "lu|u16",
-  "lu|u17",
-  "lu|u18",
-  "lv|u12|2026-12-09T20:42Z",
   "lv|u13|2026-12-09T20:42Z",
   "lv|u14|2026-12-09T20:42Z",
   "lv|u15|2026-12-09T20:42Z",
@@ -500,7 +487,20 @@
   "res|2026-12-14|Espanyol – Celta Vigo|Premier but avant la 15e minute",
   "cb|2026-12-11",
   "cb|2026-12-14",
-  "mo|2026-12-14|18"
+  "mo|2026-12-14|18",
+  "res|2026-12-08|AEK Athènes – Galatasaray|Premier but avant la 15e minute",
+  "res|2026-12-08|AS Roma – Sporting|AS Roma ou nul",
+  "res|2026-12-08|AS Roma – Sporting|AS Roma gagne et les deux équipes marquent",
+  "res|2026-12-08|Aston Villa – PSG|PSG marque",
+  "res|2026-12-08|Aston Villa – PSG|Mi-temps PSG / fin PSG",
+  "res|2026-12-08|FC Barcelone – Manchester City|Plus de 1,5 buts",
+  "res|2026-12-08|FC Barcelone – Manchester City|FC Barcelone gagne et plus de 2,5 buts",
+  "res|2026-12-08|Bayern Munich – Slavia Prague|Victoire Bayern Munich",
+  "res|2026-12-08|Bayern Munich – Slavia Prague|Bayern Munich gagne et les deux équipes marquent",
+  "res|2026-12-08|Manchester United – RB Leipzig|Manchester United marque",
+  "res|2026-12-08|Manchester United – RB Leipzig|Manchester United gagne et plus de 2,5 buts",
+  "res|2026-12-08|Naples – Club Bruges|Naples marque",
+  "res|2026-12-08|Naples – Club Bruges|Plus de 3,5 buts"
  ],
  "combos": {
   "2026-12-08": {
