@@ -1,12 +1,6 @@
 {
  "daily": "17/12/2026",
  "sent": [
-  "res|2026-12-09|Stuttgart – Lille|Mi-temps Stuttgart / fin Stuttgart",
-  "res|2026-12-09|Arsenal – Real Madrid|Plus de 1,5 buts",
-  "res|2026-12-09|Arsenal – Real Madrid|Exactement 2 buts",
-  "res|2026-12-09|LASK – Fenerbahçe|LASK ou Fenerbahçe",
-  "res|2026-12-09|LASK – Fenerbahçe|Plus de 3,5 buts",
-  "res|2026-12-09|Lens – Bodø/Glimt|Plus de 1,5 buts",
   "res|2026-12-09|Lens – Bodø/Glimt|Plus de 3,5 buts",
   "cb|2026-12-09",
   "mo|2026-12-09|12",
@@ -500,7 +494,13 @@
   "res|2026-12-09|Slovan Bratislava – Shakhtar Donetsk|Shakhtar Donetsk gagne par 2 buts d'écart ou plus",
   "res|2026-12-09|PSV – Atlético Madrid|Atlético Madrid marque",
   "res|2026-12-09|PSV – Atlético Madrid|Atlético Madrid gagne et plus de 2,5 buts",
-  "chg|x47|2026-12-17T15:45Z"
+  "chg|x47|2026-12-17T15:45Z",
+  "res|2026-12-09|Dortmund – Inter|Dortmund ou Inter",
+  "res|2026-12-09|Dortmund – Inter|Plus de 3,5 buts",
+  "res|2026-12-09|Liverpool – Porto|Liverpool gagne (remboursé si nul)",
+  "res|2026-12-09|Liverpool – Porto|Liverpool gagne et les deux équipes marquent",
+  "res|2026-12-09|Stuttgart – Lille|Stuttgart marque",
+  "chg|x52|2026-12-17T16:45Z"
  ],
  "combos": {
   "2026-12-09": {
