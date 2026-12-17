@@ -1,5 +1,5 @@
 {
- "daily": "14/12/2026",
+ "daily": "17/12/2026",
  "sent": [
   "lv|u16|2026-12-09T20:42Z",
   "lv|u17|2026-12-09T20:42Z",
@@ -558,6 +558,20 @@
    ],
    "ff": "Hull City – Tottenham",
    "ft": "Premier but avant la 15e minute"
+  },
+  "2026-12-17": {
+   "safe": [
+    "Midtjylland – Hajduk Split",
+    "Nordsjælland – KuPS Kuopio",
+    "CSKA Sofia – Thoune"
+   ],
+   "fun": [
+    "Midtjylland – Hajduk Split",
+    "Kauno Žalgiris – Fribourg",
+    "Braga – Egnatia"
+   ],
+   "ff": "Midtjylland – Hajduk Split",
+   "ft": "Midtjylland gagne sans encaisser"
   }
  }
 }
