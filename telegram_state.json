@@ -1,8 +1,6 @@
 {
  "daily": "18/12/2026",
  "sent": [
-  "lv|x35|2026-12-10T20:43Z",
-  "lv|x36|2026-12-10T20:43Z",
   "res|2026-12-10|AZ Alkmaar – Sturm Graz|AZ Alkmaar gagne (remboursé si nul)",
   "res|2026-12-10|AZ Alkmaar – Sturm Graz|Plus de 3,5 buts",
   "res|2026-12-10|Ararat-Arménie – NEC Nimègue|NEC Nimègue ou nul",
@@ -500,7 +498,9 @@
   "res|2026-12-17|Braga – Egnatia|Braga marque le premier but",
   "res|2026-12-17|Braga – Egnatia|Plus de 3,5 buts",
   "cb|2026-12-17",
-  "mo|2026-12-17|19"
+  "mo|2026-12-17|19",
+  "lu|i32",
+  "lv|g28|2026-12-18T19:42Z"
  ],
  "combos": {
   "2026-12-10": {
