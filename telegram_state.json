@@ -1,8 +1,6 @@
 {
  "daily": "18/12/2026",
  "sent": [
-  "res|2026-12-10|Ararat-Arménie – NEC Nimègue|NEC Nimègue ou nul",
-  "res|2026-12-10|Ararat-Arménie – NEC Nimègue|Plus de 3,5 buts",
   "res|2026-12-10|Hapoel Beer-Sheva – Juventus|Plus de 1,5 buts",
   "res|2026-12-10|Hapoel Beer-Sheva – Juventus|Juventus gagne et les deux équipes marquent",
   "res|2026-12-10|Jagiellonia Białystok – Crystal Palace|Crystal Palace marque",
@@ -500,7 +498,9 @@
   "lu|i32",
   "lv|g28|2026-12-18T19:42Z",
   "lv|g28|2026-12-18T20:45Z",
-  "lv|i32|2026-12-18T20:45Z"
+  "lv|i32|2026-12-18T20:45Z",
+  "res|2026-12-10|AZ Alkmaar – Sturm Graz|AZ Alkmaar gagne (remboursé si nul)",
+  "res|2026-12-10|AZ Alkmaar – Sturm Graz|Plus de 3,5 buts"
  ],
  "combos": {
   "2026-12-10": {
