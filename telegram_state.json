@@ -1,18 +1,6 @@
 {
  "daily": "19/12/2026",
  "sent": [
-  "lv|f19|2026-12-11T20:41Z",
-  "lv|s23|2026-12-11T20:41Z",
-  "lu|s24",
-  "lu|i22",
-  "lu|g20",
-  "lu|g21",
-  "lu|g22",
-  "lu|g23",
-  "lv|s24|2026-12-12T13:45Z",
-  "lu|e31",
-  "lu|e32",
-  "lu|e33",
   "lu|s25",
   "lv|g20|2026-12-12T14:50Z",
   "lv|g21|2026-12-12T14:50Z",
@@ -500,23 +488,21 @@
   "chg|g32|2026-12-19T11:44Z",
   "chg|e43|2026-12-19T11:44Z",
   "chg|s35|2026-12-19T11:44Z",
-  "chg|g33|2026-12-19T11:44Z"
+  "chg|g33|2026-12-19T11:44Z",
+  "res|2026-12-10|Levski Sofia – Lillestrøm|Levski Sofia marque",
+  "res|2026-12-10|Levski Sofia – Lillestrøm|Levski Sofia gagne sans encaisser",
+  "res|2026-12-10|Lyon – Union Saint-Gilloise|Moins de 3,5 buts",
+  "res|2026-12-10|Lyon – Union Saint-Gilloise|Lyon gagne et plus de 2,5 buts",
+  "res|2026-12-10|Real Sociedad – Torreense|Victoire Real Sociedad",
+  "res|2026-12-10|Real Sociedad – Torreense|Plus de 3,5 buts",
+  "res|2026-12-10|Salzbourg – Sparta Prague|Salzbourg marque",
+  "res|2026-12-10|Salzbourg – Sparta Prague|Salzbourg gagne et plus de 2,5 buts",
+  "cb|2026-12-10",
+  "mo|2026-12-10|13",
+  "lu|s33",
+  "lv|e41|2026-12-19T12:41Z"
  ],
  "combos": {
-  "2026-12-10": {
-   "safe": [
-    "Ararat-Arménie – NEC Nimègue",
-    "Levski Sofia – Lillestrøm",
-    "Salzbourg – Sparta Prague"
-   ],
-   "fun": [
-    "Ararat-Arménie – NEC Nimègue",
-    "Bournemouth – Viktoria Plzeň",
-    "Celje – Olympiacos"
-   ],
-   "ff": "Ararat-Arménie – NEC Nimègue",
-   "ft": "Plus de 3,5 buts"
-  },
   "2026-12-13": {
    "safe": [
     "Arsenal – Bournemouth",
