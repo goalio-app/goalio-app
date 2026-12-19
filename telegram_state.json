@@ -1,16 +1,6 @@
 {
  "daily": "19/12/2026",
  "sent": [
-  "res|2026-12-10|Marseille – Celta Vigo|Moins de 3,5 buts",
-  "res|2026-12-10|Marseille – Celta Vigo|Mi-temps Marseille / fin Marseille",
-  "res|2026-12-10|Omonia Nicosie – Celtic|Plus de 1,5 buts",
-  "res|2026-12-10|Omonia Nicosie – Celtic|Plus de 3,5 buts",
-  "res|2026-12-10|Anderlecht – Hoffenheim|Plus de 1,5 buts",
-  "res|2026-12-10|Anderlecht – Hoffenheim|Plus de 3,5 buts",
-  "res|2026-12-10|Rennes – Dinamo Zagreb|Rennes marque",
-  "res|2026-12-10|Rennes – Dinamo Zagreb|Mi-temps Rennes / fin Rennes",
-  "res|2026-12-10|Celje – Olympiacos|Olympiacos marque",
-  "res|2026-12-10|Celje – Olympiacos|Olympiacos gagne et plus de 2,5 buts",
   "res|2026-12-10|AC Milan – Sunderland|AC Milan ou nul",
   "res|2026-12-10|AC Milan – Sunderland|AC Milan gagne sans encaisser",
   "res|2026-12-10|Bournemouth – Viktoria Plzeň|Bournemouth ou Viktoria Plzeň",
@@ -500,7 +490,17 @@
   "res|2026-12-10|Ararat-Arménie – NEC Nimègue|NEC Nimègue ou nul",
   "res|2026-12-10|Ararat-Arménie – NEC Nimègue|Plus de 3,5 buts",
   "res|2026-12-18|Frosinone – Lazio|Lazio marque",
-  "res|2026-12-18|Frosinone – Lazio|Plus de 3,5 buts"
+  "res|2026-12-18|Frosinone – Lazio|Plus de 3,5 buts",
+  "res|2026-12-10|Hapoel Beer-Sheva – Juventus|Plus de 1,5 buts",
+  "res|2026-12-10|Hapoel Beer-Sheva – Juventus|Juventus gagne et les deux équipes marquent",
+  "res|2026-12-10|Jagiellonia Białystok – Crystal Palace|Crystal Palace marque",
+  "res|2026-12-10|Jagiellonia Białystok – Crystal Palace|Crystal Palace gagne par 2 buts d'écart ou plus",
+  "res|2026-12-18|Bayern Munich – Werder Brême|Plus de 1,5 buts",
+  "res|2026-12-18|Bayern Munich – Werder Brême|Bayern Munich gagne et les deux équipes marquent",
+  "res|2026-12-18|Lecce – Inter|Plus de 1,5 buts",
+  "res|2026-12-18|Lecce – Inter|Inter gagne et les deux équipes marquent",
+  "cb|2026-12-18",
+  "mo|2026-12-18|20"
  ],
  "combos": {
   "2026-12-10": {
