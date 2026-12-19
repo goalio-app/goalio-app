@@ -1,10 +1,6 @@
 {
- "daily": "18/12/2026",
+ "daily": "19/12/2026",
  "sent": [
-  "res|2026-12-10|Hapoel Beer-Sheva – Juventus|Plus de 1,5 buts",
-  "res|2026-12-10|Hapoel Beer-Sheva – Juventus|Juventus gagne et les deux équipes marquent",
-  "res|2026-12-10|Jagiellonia Białystok – Crystal Palace|Crystal Palace marque",
-  "res|2026-12-10|Jagiellonia Białystok – Crystal Palace|Crystal Palace gagne par 2 buts d'écart ou plus",
   "res|2026-12-10|Marseille – Celta Vigo|Moins de 3,5 buts",
   "res|2026-12-10|Marseille – Celta Vigo|Mi-temps Marseille / fin Marseille",
   "res|2026-12-10|Omonia Nicosie – Celtic|Plus de 1,5 buts",
@@ -500,7 +496,11 @@
   "lv|g28|2026-12-18T20:45Z",
   "lv|i32|2026-12-18T20:45Z",
   "res|2026-12-10|AZ Alkmaar – Sturm Graz|AZ Alkmaar gagne (remboursé si nul)",
-  "res|2026-12-10|AZ Alkmaar – Sturm Graz|Plus de 3,5 buts"
+  "res|2026-12-10|AZ Alkmaar – Sturm Graz|Plus de 3,5 buts",
+  "res|2026-12-10|Ararat-Arménie – NEC Nimègue|NEC Nimègue ou nul",
+  "res|2026-12-10|Ararat-Arménie – NEC Nimègue|Plus de 3,5 buts",
+  "res|2026-12-18|Frosinone – Lazio|Lazio marque",
+  "res|2026-12-18|Frosinone – Lazio|Plus de 3,5 buts"
  ],
  "combos": {
   "2026-12-10": {
@@ -572,6 +572,20 @@
    ],
    "ff": "Frosinone – Lazio",
    "ft": "Plus de 3,5 buts"
+  },
+  "2026-12-19": {
+   "safe": [
+    "FC Barcelone – Real Sociedad",
+    "Séville – Racing Santander",
+    "Bournemouth – Coventry"
+   ],
+   "fun": [
+    "Séville – Racing Santander",
+    "RB Leipzig – Dortmund",
+    "Bournemouth – Coventry"
+   ],
+   "ff": "Séville – Racing Santander",
+   "ft": "Séville gagne sans encaisser"
   }
  }
 }
