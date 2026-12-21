@@ -1,19 +1,6 @@
 {
  "daily": "21/12/2026",
  "sent": [
-  "lu|e44",
-  "lu|s34",
-  "lv|i33|2026-12-19T14:45Z",
-  "lv|g29|2026-12-19T14:45Z",
-  "lv|g30|2026-12-19T14:45Z",
-  "lv|g31|2026-12-19T14:45Z",
-  "lv|g32|2026-12-19T14:45Z",
-  "chg|i35|2026-12-19T14:45Z",
-  "lu|i34",
-  "lu|s35",
-  "lu|g33",
-  "lu|e45",
-  "lv|i34|2026-12-19T17:43Z",
   "lv|g33|2026-12-19T17:43Z",
   "lv|s35|2026-12-19T17:43Z",
   "lv|e45|2026-12-19T17:43Z",
@@ -500,7 +487,20 @@
   "res|2026-12-18|Lecce – Inter|Plus de 1,5 buts",
   "res|2026-12-18|Lecce – Inter|Inter gagne et les deux équipes marquent",
   "cb|2026-12-18",
-  "mo|2026-12-18|20"
+  "mo|2026-12-18|20",
+  "res|2026-12-10|Benfica – OFI Crète|But en 1re mi-temps",
+  "res|2026-12-10|Benfica – OFI Crète|Plus de 3,5 buts",
+  "res|2026-12-10|Lech Poznań – Ferencváros|Lech Poznań marque",
+  "res|2026-12-10|Lech Poznań – Ferencváros|Exactement 2 buts",
+  "res|2026-12-10|Levski Sofia – Lillestrøm|Levski Sofia marque",
+  "res|2026-12-10|Levski Sofia – Lillestrøm|Levski Sofia gagne sans encaisser",
+  "res|2026-12-10|Lyon – Union Saint-Gilloise|Moins de 3,5 buts",
+  "res|2026-12-10|Lyon – Union Saint-Gilloise|Lyon gagne et plus de 2,5 buts",
+  "res|2026-12-10|Real Sociedad – Torreense|Victoire Real Sociedad",
+  "res|2026-12-10|Real Sociedad – Torreense|Plus de 3,5 buts",
+  "res|2026-12-10|Salzbourg – Sparta Prague|Salzbourg marque",
+  "res|2026-12-10|Salzbourg – Sparta Prague|Salzbourg gagne et plus de 2,5 buts",
+  "mo|2026-12-10|13"
  ],
  "combos": {
   "2026-12-18": {
