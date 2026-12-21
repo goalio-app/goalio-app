@@ -1,8 +1,6 @@
 {
  "daily": "21/12/2026",
  "sent": [
-  "lv|g33|2026-12-19T17:43Z",
-  "lv|s35|2026-12-19T17:43Z",
   "lv|e45|2026-12-19T17:43Z",
   "chg|s36|2026-12-19T17:43Z",
   "lv|g33|2026-12-19T18:42Z",
@@ -500,7 +498,9 @@
   "res|2026-12-10|Real Sociedad – Torreense|Plus de 3,5 buts",
   "res|2026-12-10|Salzbourg – Sparta Prague|Salzbourg marque",
   "res|2026-12-10|Salzbourg – Sparta Prague|Salzbourg gagne et plus de 2,5 buts",
-  "mo|2026-12-10|13"
+  "mo|2026-12-10|13",
+  "lu|e50",
+  "lu|s42"
  ],
  "combos": {
   "2026-12-18": {
