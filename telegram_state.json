@@ -1,12 +1,6 @@
 {
  "daily": "21/12/2026",
  "sent": [
-  "lv|g33|2026-12-19T18:42Z",
-  "lv|s35|2026-12-19T18:42Z",
-  "lv|e45|2026-12-19T18:42Z",
-  "lu|i35",
-  "lu|s36",
-  "res|2026-12-19|Brentford – Newcastle|Brentford marque",
   "res|2026-12-19|Brentford – Newcastle|Mi-temps Brentford / fin Brentford",
   "res|2026-12-19|Séville – Racing Santander|Séville ou nul",
   "res|2026-12-19|Séville – Racing Santander|Séville gagne sans encaisser",
@@ -500,7 +494,13 @@
   "lu|e50",
   "lu|s42",
   "lv|e50|2026-12-21T20:44Z",
-  "lv|s42|2026-12-21T20:44Z"
+  "lv|s42|2026-12-21T20:44Z",
+  "res|2026-12-21|Chelsea – Aston Villa|Chelsea marque",
+  "res|2026-12-21|Chelsea – Aston Villa|Plus de 3,5 buts",
+  "res|2026-12-21|Athletic Bilbao – Betis|Athletic Bilbao marque",
+  "res|2026-12-21|Athletic Bilbao – Betis|Mi-temps Athletic Bilbao / fin Athletic Bilbao",
+  "cb|2026-12-21",
+  "mo|2026-12-21|24"
  ],
  "combos": {
   "2026-12-18": {
