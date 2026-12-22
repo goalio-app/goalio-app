@@ -1,7 +1,6 @@
 {
  "daily": "21/12/2026",
  "sent": [
-  "res|2026-12-19|Brentford – Newcastle|Mi-temps Brentford / fin Brentford",
   "res|2026-12-19|Séville – Racing Santander|Séville ou nul",
   "res|2026-12-19|Séville – Racing Santander|Séville gagne sans encaisser",
   "res|2026-12-19|Sassuolo – Parme|Sassuolo marque",
@@ -500,7 +499,8 @@
   "res|2026-12-21|Athletic Bilbao – Betis|Athletic Bilbao marque",
   "res|2026-12-21|Athletic Bilbao – Betis|Mi-temps Athletic Bilbao / fin Athletic Bilbao",
   "cb|2026-12-21",
-  "mo|2026-12-21|24"
+  "mo|2026-12-21|24",
+  "res|2026-12-19|Brentford – Newcastle|Brentford marque"
  ],
  "combos": {
   "2026-12-18": {
