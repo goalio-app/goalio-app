@@ -1,7 +1,6 @@
 {
  "daily": "21/12/2026",
  "sent": [
-  "res|2026-12-19|Leverkusen – Francfort|Leverkusen gagne et les deux équipes marquent",
   "res|2026-12-19|Augsbourg – Paderborn|Augsbourg ou nul",
   "res|2026-12-19|Augsbourg – Paderborn|Plus de 3,5 buts",
   "res|2026-12-19|Mayence – Cologne|Mayence marque",
@@ -500,7 +499,8 @@
   "res|2026-12-19|Séville – Racing Santander|Séville ou nul",
   "res|2026-12-19|Séville – Racing Santander|Séville gagne sans encaisser",
   "res|2026-12-19|Sassuolo – Parme|Sassuolo marque",
-  "res|2026-12-19|Sassuolo – Parme|Sassuolo gagne et plus de 2,5 buts"
+  "res|2026-12-19|Sassuolo – Parme|Sassuolo gagne et plus de 2,5 buts",
+  "res|2026-12-19|Leverkusen – Francfort|Plus de 1,5 buts"
  ],
  "combos": {
   "2026-12-18": {
