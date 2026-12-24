@@ -1,7 +1,6 @@
 {
  "daily": "21/12/2026",
  "sent": [
-  "res|2026-12-19|Liverpool – Tottenham|Liverpool gagne par 2 buts d'écart ou plus",
   "cb|2026-12-19",
   "mo|2026-12-19|21",
   "res|2026-12-12|Levante – Alavés|Moins de 3,5 buts",
@@ -500,7 +499,8 @@
   "res|2026-12-19|Osasuna – Villarreal|Villarreal marque",
   "res|2026-12-19|Osasuna – Villarreal|Mi-temps Villarreal / fin Villarreal",
   "res|2026-12-19|RB Leipzig – Dortmund|Plus de 1,5 buts",
-  "res|2026-12-19|RB Leipzig – Dortmund|Mi-temps RB Leipzig / fin RB Leipzig"
+  "res|2026-12-19|RB Leipzig – Dortmund|Mi-temps RB Leipzig / fin RB Leipzig",
+  "res|2026-12-19|Liverpool – Tottenham|Liverpool marque"
  ],
  "combos": {
   "2026-12-18": {
