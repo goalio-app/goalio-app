@@ -1,7 +1,6 @@
 {
  "daily": "21/12/2026",
  "sent": [
-  "res|2026-12-12|Dortmund – Augsbourg|Dortmund ou nul",
   "res|2026-12-12|Dortmund – Augsbourg|Dortmund gagne sans encaisser",
   "res|2026-12-12|Stuttgart – Union Berlin|Stuttgart gagne (remboursé si nul)",
   "res|2026-12-12|Stuttgart – Union Berlin|Stuttgart gagne et les deux équipes marquent",
@@ -500,7 +499,8 @@
   "mo|2026-12-19|21",
   "res|2026-12-12|Levante – Alavés|Moins de 3,5 buts",
   "res|2026-12-12|Levante – Alavés|Plus de 3,5 buts",
-  "res|2026-12-12|Cagliari – Venise|Moins de 3,5 buts"
+  "res|2026-12-12|Cagliari – Venise|Moins de 3,5 buts",
+  "res|2026-12-12|Cagliari – Venise|Premier but avant la 15e minute"
  ],
  "combos": {
   "2026-12-18": {
