@@ -1,7 +1,6 @@
 {
  "daily": "21/12/2026",
  "sent": [
-  "res|2026-12-12|Fulham – Brentford|Premier but avant la 15e minute",
   "res|2026-12-12|Ipswich – Newcastle|Newcastle marque",
   "res|2026-12-12|Ipswich – Newcastle|Mi-temps Newcastle / fin Newcastle",
   "res|2026-12-12|Liverpool – Leeds|Liverpool ou Leeds",
@@ -500,7 +499,8 @@
   "res|2026-12-12|Cologne – RB Leipzig|RB Leipzig marque",
   "res|2026-12-12|Cologne – RB Leipzig|RB Leipzig gagne et plus de 2,5 buts",
   "res|2026-12-12|Paderborn – Elversberg|Paderborn marque",
-  "res|2026-12-12|Paderborn – Elversberg|Plus de 3,5 buts"
+  "res|2026-12-12|Paderborn – Elversberg|Plus de 3,5 buts",
+  "res|2026-12-12|Fulham – Brentford|Moins de 3,5 buts"
  ],
  "combos": {
   "2026-12-18": {
