@@ -1,10 +1,6 @@
 {
  "daily": "26/12/2026",
  "sent": [
-  "res|2026-11-28|Betis – Rayo Vallecano|Betis gagne sans encaisser",
-  "res|2026-11-28|Frosinone – Parme|Frosinone ou nul",
-  "res|2026-11-28|Frosinone – Parme|Frosinone gagne et les deux équipes marquent",
-  "res|2026-11-28|Mayence – Union Berlin|Mayence gagne (remboursé si nul)",
   "res|2026-11-28|Mayence – Union Berlin|Plus de 3,5 buts",
   "res|2026-11-28|Hambourg – Bayern Munich|Plus de 1,5 buts",
   "res|2026-11-28|Hambourg – Bayern Munich|Bayern Munich gagne et les deux équipes marquent",
@@ -500,7 +496,11 @@
   "res|2026-11-27|Venise – Bologne|Moins de 3,5 buts",
   "res|2026-11-27|Venise – Bologne|Bologne gagne sans encaisser",
   "res|2026-11-27|Nottingham Forest – Chelsea|Nottingham Forest ou Chelsea",
-  "lv|e57|2026-12-26T20:41Z"
+  "lv|e57|2026-12-26T20:41Z",
+  "res|2026-11-27|Nottingham Forest – Chelsea|Exactement 2 buts",
+  "res|2026-11-27|Levante – Racing Santander|Levante marque",
+  "res|2026-11-27|Levante – Racing Santander|Levante gagne et plus de 2,5 buts",
+  "res|2026-11-28|Betis – Rayo Vallecano|Betis ou nul"
  ],
  "combos": {
   "2026-12-18": {
