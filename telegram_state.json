@@ -1,7 +1,6 @@
 {
- "daily": "21/12/2026",
+ "daily": "26/12/2026",
  "sent": [
-  "res|2026-12-12|PSG – Paris FC|PSG gagne sans encaisser",
   "res|2026-12-12|Lecce – Sassuolo|Moins de 3,5 buts",
   "res|2026-12-12|Lecce – Sassuolo|Premier but avant la 15e minute",
   "res|2026-12-12|Manchester City – Chelsea|Manchester City marque",
@@ -500,7 +499,8 @@
   "res|2026-12-12|Liverpool – Leeds|Liverpool ou Leeds",
   "res|2026-12-12|Liverpool – Leeds|Mi-temps Liverpool / fin Liverpool",
   "res|2026-12-12|Villarreal – Rayo Vallecano|Villarreal ou nul",
-  "res|2026-12-12|Villarreal – Rayo Vallecano|Villarreal gagne par 2 buts d'écart ou plus"
+  "res|2026-12-12|Villarreal – Rayo Vallecano|Villarreal gagne par 2 buts d'écart ou plus",
+  "res|2026-12-12|PSG – Paris FC|PSG gagne (remboursé si nul)"
  ],
  "combos": {
   "2026-12-18": {
@@ -542,6 +542,20 @@
    ],
    "ff": "Athletic Bilbao – Betis",
    "ft": "Mi-temps Athletic Bilbao / fin Athletic Bilbao"
+  },
+  "2026-12-26": {
+   "safe": [
+    "Ipswich – Brentford",
+    "Hull City – Liverpool",
+    "Fulham – Brighton"
+   ],
+   "fun": [
+    "Everton – Sunderland",
+    "Hull City – Liverpool",
+    "Ipswich – Brentford"
+   ],
+   "ff": "Everton – Sunderland",
+   "ft": "Premier but avant la 15e minute"
   }
  }
 }
