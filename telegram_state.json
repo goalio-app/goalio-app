@@ -1,19 +1,6 @@
 {
  "daily": "27/12/2026",
  "sent": [
-  "res|2026-12-13|Brighton – Everton|Brighton gagne et plus de 2,5 buts",
-  "res|2026-12-13|Sunderland – Nottingham Forest|Moins de 3,5 buts",
-  "res|2026-12-13|Sunderland – Nottingham Forest|Nottingham Forest gagne sans encaisser",
-  "res|2026-12-13|Inter – Torino|Victoire Inter",
-  "res|2026-12-13|Inter – Torino|Inter gagne et les deux équipes marquent",
-  "res|2026-12-13|Mayence – Fribourg|Moins de 3,5 buts",
-  "res|2026-12-13|Mayence – Fribourg|Premier but avant la 15e minute",
-  "res|2026-12-13|Deportivo La Corogne – Athletic Bilbao|Deportivo La Corogne ou Athletic Bilbao",
-  "res|2026-12-13|Deportivo La Corogne – Athletic Bilbao|Premier but avant la 15e minute",
-  "res|2026-12-13|Rennes – Monaco|But en 1re mi-temps",
-  "res|2026-12-13|Rennes – Monaco|Exactement 2 buts",
-  "res|2026-12-13|Coventry – Aston Villa|Aston Villa marque",
-  "res|2026-12-13|Coventry – Aston Villa|Mi-temps Aston Villa / fin Aston Villa",
   "res|2026-12-13|Hoffenheim – Bayern Munich|Hoffenheim ou Bayern Munich",
   "res|2026-12-13|Hoffenheim – Bayern Munich|Bayern Munich gagne et plus de 2,5 buts",
   "res|2026-12-13|Parme – Fiorentina|Fiorentina gagne (remboursé si nul)",
@@ -500,7 +487,20 @@
   "res|2026-12-20|Rayo Vallecano – Málaga|Plus de 3,5 buts",
   "res|2026-12-20|Torino – Cagliari|Moins de 3,5 buts",
   "res|2026-12-20|Torino – Cagliari|Torino gagne sans encaisser",
-  "res|2026-12-20|Venise – Monza|Venise marque"
+  "res|2026-12-20|Venise – Monza|Venise marque",
+  "res|2026-12-13|Arsenal – Bournemouth|Arsenal gagne par 2 buts d'écart ou plus",
+  "res|2026-12-13|Brighton – Everton|Brighton marque",
+  "res|2026-12-20|Venise – Monza|Premier but avant la 15e minute",
+  "res|2026-12-20|Brighton – Ipswich|Brighton ou Ipswich",
+  "res|2026-12-20|Brighton – Ipswich|Plus de 3,5 buts",
+  "res|2026-12-20|Nottingham Forest – Everton|Moins de 3,5 buts",
+  "res|2026-12-20|Nottingham Forest – Everton|Premier but avant la 15e minute",
+  "res|2026-12-20|Sunderland – Crystal Palace|Moins de 3,5 buts",
+  "res|2026-12-20|Sunderland – Crystal Palace|Exactement 2 buts",
+  "res|2026-12-20|Fribourg – Stuttgart|Fribourg marque",
+  "res|2026-12-20|Fribourg – Stuttgart|Mi-temps Fribourg / fin Fribourg",
+  "mo|2026-12-20|22",
+  "lu|e58"
  ],
  "combos": {
   "2026-12-18": {
