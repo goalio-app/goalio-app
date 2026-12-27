@@ -1,20 +1,6 @@
 {
  "daily": "27/12/2026",
  "sent": [
-  "res|2026-12-13|Hoffenheim – Bayern Munich|Hoffenheim ou Bayern Munich",
-  "res|2026-12-13|Hoffenheim – Bayern Munich|Bayern Munich gagne et plus de 2,5 buts",
-  "res|2026-12-13|Parme – Fiorentina|Fiorentina gagne (remboursé si nul)",
-  "res|2026-12-13|Parme – Fiorentina|Fiorentina gagne sans encaisser",
-  "res|2026-12-13|Real Sociedad – Getafe|Real Sociedad gagne (remboursé si nul)",
-  "res|2026-12-13|Real Sociedad – Getafe|Plus de 3,5 buts",
-  "res|2026-12-13|Werder Brême – Leverkusen|Leverkusen marque",
-  "res|2026-12-13|Werder Brême – Leverkusen|Plus de 3,5 buts",
-  "res|2026-12-13|Crystal Palace – Manchester United|Plus de 1,5 buts",
-  "res|2026-12-13|Crystal Palace – Manchester United|Manchester United gagne et plus de 2,5 buts",
-  "res|2026-12-13|Lyon – Marseille|But en 1re mi-temps",
-  "res|2026-12-13|Lyon – Marseille|Exactement 2 buts",
-  "res|2026-12-13|Naples – AC Milan|Moins de 3,5 buts",
-  "res|2026-12-13|Naples – AC Milan|Premier but avant la 15e minute",
   "res|2026-12-13|Real Madrid – Osasuna|Les deux équipes ne marquent pas toutes les deux",
   "res|2026-12-13|Real Madrid – Osasuna|Score exact 2-0",
   "cb|2026-12-13",
@@ -500,7 +486,21 @@
   "res|2026-12-20|Fribourg – Stuttgart|Fribourg marque",
   "res|2026-12-20|Fribourg – Stuttgart|Mi-temps Fribourg / fin Fribourg",
   "mo|2026-12-20|22",
-  "lu|e58"
+  "lu|e58",
+  "res|2026-12-13|Brighton – Everton|Brighton gagne et plus de 2,5 buts",
+  "res|2026-12-13|Sunderland – Nottingham Forest|Moins de 3,5 buts",
+  "res|2026-12-13|Sunderland – Nottingham Forest|Nottingham Forest gagne sans encaisser",
+  "res|2026-12-13|Inter – Torino|Victoire Inter",
+  "res|2026-12-13|Inter – Torino|Inter gagne et les deux équipes marquent",
+  "res|2026-12-13|Mayence – Fribourg|Moins de 3,5 buts",
+  "res|2026-12-13|Mayence – Fribourg|Premier but avant la 15e minute",
+  "res|2026-12-13|Deportivo La Corogne – Athletic Bilbao|Deportivo La Corogne ou Athletic Bilbao",
+  "res|2026-12-13|Deportivo La Corogne – Athletic Bilbao|Premier but avant la 15e minute",
+  "res|2026-12-13|Rennes – Monaco|But en 1re mi-temps",
+  "res|2026-12-13|Rennes – Monaco|Exactement 2 buts",
+  "res|2026-12-13|Coventry – Aston Villa|Aston Villa marque",
+  "res|2026-12-13|Coventry – Aston Villa|Mi-temps Aston Villa / fin Aston Villa",
+  "lv|e58|2026-12-27T14:41Z"
  ],
  "combos": {
   "2026-12-18": {
