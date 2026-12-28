@@ -1,25 +1,6 @@
 {
  "daily": "27/12/2026",
  "sent": [
-  "res|2026-12-19|Sassuolo – Parme|Sassuolo gagne et plus de 2,5 buts",
-  "res|2026-12-19|Leverkusen – Francfort|Plus de 1,5 buts",
-  "res|2026-12-19|Leverkusen – Francfort|Leverkusen gagne et les deux équipes marquent",
-  "res|2026-12-19|Augsbourg – Paderborn|Augsbourg ou nul",
-  "res|2026-12-19|Augsbourg – Paderborn|Plus de 3,5 buts",
-  "res|2026-12-19|Mayence – Cologne|Mayence marque",
-  "res|2026-12-19|Mayence – Cologne|Plus de 3,5 buts",
-  "res|2026-12-19|Elversberg – Hambourg|Elversberg marque",
-  "res|2026-12-19|Elversberg – Hambourg|Elversberg gagne par 2 buts d'écart ou plus",
-  "res|2026-12-19|Bournemouth – Coventry|Bournemouth ou Coventry",
-  "res|2026-12-19|Bournemouth – Coventry|Plus de 3,5 buts",
-  "res|2026-12-19|Leeds – Fulham|Moins de 3,5 buts",
-  "res|2026-12-19|Leeds – Fulham|Premier but avant la 15e minute",
-  "res|2026-12-19|Manchester City – Hull City|Victoire Manchester City",
-  "res|2026-12-19|Manchester City – Hull City|Manchester City gagne et les deux équipes marquent",
-  "res|2026-12-19|Valence – Espanyol|Moins de 3,5 buts",
-  "res|2026-12-19|Valence – Espanyol|Premier but avant la 15e minute",
-  "res|2026-12-19|AC Milan – Côme|But en 1re mi-temps",
-  "res|2026-12-19|AC Milan – Côme|Exactement 2 buts",
   "res|2026-12-19|Osasuna – Villarreal|Villarreal marque",
   "res|2026-12-19|Osasuna – Villarreal|Mi-temps Villarreal / fin Villarreal",
   "res|2026-12-19|RB Leipzig – Dortmund|Plus de 1,5 buts",
@@ -500,21 +481,28 @@
   "res|2026-12-18|Lecce – Inter|Plus de 1,5 buts",
   "res|2026-12-18|Lecce – Inter|Inter gagne et les deux équipes marquent",
   "cb|2026-12-18",
-  "mo|2026-12-18|20"
+  "mo|2026-12-18|20",
+  "res|2026-12-10|Levski Sofia – Lillestrøm|Levski Sofia gagne sans encaisser",
+  "res|2026-12-10|Lyon – Union Saint-Gilloise|Moins de 3,5 buts",
+  "res|2026-12-10|Lyon – Union Saint-Gilloise|Lyon gagne et plus de 2,5 buts",
+  "res|2026-12-10|Real Sociedad – Torreense|Victoire Real Sociedad",
+  "res|2026-12-10|Real Sociedad – Torreense|Plus de 3,5 buts",
+  "res|2026-12-10|Salzbourg – Sparta Prague|Salzbourg marque",
+  "res|2026-12-10|Salzbourg – Sparta Prague|Salzbourg gagne et plus de 2,5 buts",
+  "res|2026-12-19|Brentford – Newcastle|Brentford marque",
+  "res|2026-12-19|Brentford – Newcastle|Mi-temps Brentford / fin Brentford",
+  "res|2026-12-19|Séville – Racing Santander|Séville ou nul",
+  "res|2026-12-19|Séville – Racing Santander|Séville gagne sans encaisser",
+  "res|2026-12-19|Sassuolo – Parme|Sassuolo marque",
+  "res|2026-12-21|Chelsea – Aston Villa|Chelsea marque",
+  "res|2026-12-21|Chelsea – Aston Villa|Plus de 3,5 buts",
+  "res|2026-12-21|Athletic Bilbao – Betis|Athletic Bilbao marque",
+  "res|2026-12-21|Athletic Bilbao – Betis|Mi-temps Athletic Bilbao / fin Athletic Bilbao",
+  "cb|2026-12-21",
+  "mo|2026-12-10|13",
+  "mo|2026-12-21|24"
  ],
  "combos": {
-  "2026-12-21": {
-   "safe": [
-    "Athletic Bilbao – Betis",
-    "Chelsea – Aston Villa"
-   ],
-   "fun": [
-    "Athletic Bilbao – Betis",
-    "Chelsea – Aston Villa"
-   ],
-   "ff": "Athletic Bilbao – Betis",
-   "ft": "Mi-temps Athletic Bilbao / fin Athletic Bilbao"
-  },
   "2026-12-26": {
    "safe": [
     "Ipswich – Brentford",
