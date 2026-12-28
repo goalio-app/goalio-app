@@ -1,15 +1,6 @@
 {
  "daily": "27/12/2026",
  "sent": [
-  "res|2026-11-26|Viktoria Plzeň – Benfica|Plus de 3,5 buts",
-  "res|2026-12-12|Le Havre – Le Mans|Premier but avant la 15e minute",
-  "res|2026-12-12|Nice – Lens|But en 1re mi-temps",
-  "res|2026-12-12|Nice – Lens|Exactement 2 buts",
-  "res|2026-12-12|Côme – Bologne|Côme ou nul",
-  "res|2026-12-12|Côme – Bologne|Exactement 2 buts",
-  "res|2026-12-12|Betis – Racing Santander|Betis gagne sans encaisser",
-  "mo|2026-12-12|14",
-  "lv|e56|2026-12-26T17:42Z",
   "res|2026-11-26|Union Saint-Gilloise – Lech Poznań|Union Saint-Gilloise ou Lech Poznań",
   "res|2026-11-26|Union Saint-Gilloise – Lech Poznań|Plus de 3,5 buts",
   "res|2026-11-26|Salzbourg – Ararat-Arménie|Victoire Salzbourg",
@@ -500,7 +491,16 @@
   "res|2026-12-19|AS Roma – Juventus|AS Roma ou Juventus",
   "res|2026-12-19|AS Roma – Juventus|Premier but avant la 15e minute",
   "res|2026-12-19|FC Barcelone – Real Sociedad|Victoire FC Barcelone",
-  "res|2026-12-19|FC Barcelone – Real Sociedad|FC Barcelone gagne et les deux équipes marquent"
+  "res|2026-12-19|FC Barcelone – Real Sociedad|FC Barcelone gagne et les deux équipes marquent",
+  "res|2026-11-26|Olympiacos – AC Milan|Plus de 3,5 buts",
+  "res|2026-11-26|Beşiktaş – Hapoel Beer-Sheva|Plus de 1,5 buts",
+  "res|2026-11-26|Beşiktaş – Hapoel Beer-Sheva|Beşiktaş gagne et les deux équipes marquent",
+  "res|2026-11-26|Viktoria Plzeň – Benfica|Benfica ou nul",
+  "res|2026-12-12|Angers – Strasbourg|Strasbourg marque",
+  "res|2026-12-12|Angers – Strasbourg|Strasbourg gagne et plus de 2,5 buts",
+  "res|2026-12-12|Brest – Troyes|Brest marque",
+  "res|2026-12-12|Brest – Troyes|Mi-temps Brest / fin Brest",
+  "res|2026-12-12|Le Havre – Le Mans|Moins de 3,5 buts"
  ],
  "combos": {
   "2026-12-26": {
