@@ -1,14 +1,6 @@
 {
- "daily": "27/12/2026",
+ "daily": "29/12/2026",
  "sent": [
-  "res|2026-11-26|Crystal Palace – Real Sociedad|Crystal Palace marque",
-  "res|2026-11-26|Crystal Palace – Real Sociedad|Crystal Palace gagne et plus de 2,5 buts",
-  "lv|e56|2026-12-26T18:42Z",
-  "res|2026-11-26|Juventus – Omonia Nicosie|Juventus marque le premier but",
-  "res|2026-11-26|Juventus – Omonia Nicosie|Exactement 2 buts",
-  "res|2026-11-26|Hoffenheim – Sturm Graz|Hoffenheim ou Sturm Graz",
-  "res|2026-11-26|Hoffenheim – Sturm Graz|Hoffenheim gagne et les deux équipes marquent",
-  "res|2026-11-26|Sparta Prague – AZ Alkmaar|But en 1re mi-temps",
   "res|2026-11-26|Sparta Prague – AZ Alkmaar|Mi-temps AZ Alkmaar / fin AZ Alkmaar",
   "res|2026-11-26|Fribourg – Twente|Plus de 1,5 buts",
   "res|2026-11-26|Fribourg – Twente|Plus de 3,5 buts",
@@ -500,7 +492,15 @@
   "res|2026-12-12|Côme – Bologne|Côme ou nul",
   "res|2026-12-12|Côme – Bologne|Exactement 2 buts",
   "res|2026-12-12|Betis – Racing Santander|Betis gagne sans encaisser",
-  "mo|2026-12-12|14"
+  "mo|2026-12-12|14",
+  "res|2026-11-26|Union Saint-Gilloise – Lech Poznań|Union Saint-Gilloise ou Lech Poznań",
+  "res|2026-11-26|Union Saint-Gilloise – Lech Poznań|Plus de 3,5 buts",
+  "res|2026-11-26|Salzbourg – Ararat-Arménie|Victoire Salzbourg",
+  "res|2026-11-26|Salzbourg – Ararat-Arménie|Salzbourg gagne et les deux équipes marquent",
+  "res|2026-11-26|Marseille – Levski Sofia|Marseille ou Levski Sofia",
+  "res|2026-11-26|Marseille – Levski Sofia|Exactement 2 buts",
+  "res|2026-11-26|Celta Vigo – Bournemouth|Bournemouth marque",
+  "res|2026-11-26|Celta Vigo – Bournemouth|Mi-temps Bournemouth / fin Bournemouth"
  ],
  "combos": {
   "2026-12-26": {
@@ -530,6 +530,20 @@
    ],
    "ff": "Coventry – Chelsea",
    "ft": "Chelsea gagne par 2 buts d'écart ou plus"
+  },
+  "2026-12-29": {
+   "safe": [
+    "Everton – Manchester City",
+    "Hull City – Leeds",
+    "Tottenham – Brighton"
+   ],
+   "fun": [
+    "Tottenham – Brighton",
+    "Hull City – Leeds",
+    "Everton – Manchester City"
+   ],
+   "ff": "Tottenham – Brighton",
+   "ft": "Premier but avant la 15e minute"
   }
  }
 }
