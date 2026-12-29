@@ -1,11 +1,6 @@
 {
  "daily": "29/12/2026",
  "sent": [
-  "res|2026-11-28|Mayence – Union Berlin|Plus de 3,5 buts",
-  "res|2026-11-28|Hambourg – Bayern Munich|Plus de 1,5 buts",
-  "res|2026-11-28|Hambourg – Bayern Munich|Bayern Munich gagne et les deux équipes marquent",
-  "res|2026-11-28|Cologne – Elversberg|Cologne marque",
-  "res|2026-11-28|Cologne – Elversberg|Cologne gagne et plus de 2,5 buts",
   "res|2026-11-28|Paderborn – Schalke 04|Moins de 3,5 buts",
   "res|2026-11-28|Paderborn – Schalke 04|Exactement 2 buts",
   "res|2026-11-28|Leeds – Coventry|Leeds gagne (remboursé si nul)",
@@ -500,7 +495,12 @@
   "res|2026-12-26|Fulham – Brighton|Brighton marque",
   "res|2026-12-26|Fulham – Brighton|Brighton gagne et plus de 2,5 buts",
   "res|2026-12-26|Ipswich – Brentford|Brentford marque",
-  "res|2026-12-26|Ipswich – Brentford|Brentford gagne par 2 buts d'écart ou plus"
+  "res|2026-12-26|Ipswich – Brentford|Brentford gagne par 2 buts d'écart ou plus",
+  "res|2026-12-26|Tottenham – Bournemouth|Moins de 3,5 buts",
+  "res|2026-12-26|Tottenham – Bournemouth|Plus de 3,5 buts",
+  "res|2026-12-26|Hull City – Liverpool|Liverpool ou nul",
+  "res|2026-12-26|Hull City – Liverpool|Liverpool gagne et les deux équipes marquent",
+  "cb|2026-12-26"
  ],
  "combos": {
   "2026-12-26": {
