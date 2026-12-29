@@ -1,11 +1,6 @@
 {
  "daily": "29/12/2026",
  "sent": [
-  "res|2026-12-26|Everton – Sunderland|Premier but avant la 15e minute",
-  "res|2026-12-26|Fulham – Brighton|Brighton marque",
-  "res|2026-12-26|Fulham – Brighton|Brighton gagne et plus de 2,5 buts",
-  "res|2026-12-26|Ipswich – Brentford|Brentford marque",
-  "res|2026-12-26|Ipswich – Brentford|Brentford gagne par 2 buts d'écart ou plus",
   "res|2026-12-26|Tottenham – Bournemouth|Moins de 3,5 buts",
   "res|2026-12-26|Tottenham – Bournemouth|Plus de 3,5 buts",
   "res|2026-12-26|Hull City – Liverpool|Liverpool ou nul",
@@ -500,7 +495,12 @@
   "res|2026-11-27|Levante – Racing Santander|Levante gagne et plus de 2,5 buts",
   "res|2026-11-28|Betis – Rayo Vallecano|Betis ou nul",
   "res|2026-11-28|Betis – Rayo Vallecano|Betis gagne sans encaisser",
-  "res|2026-11-28|Frosinone – Parme|Frosinone ou nul"
+  "res|2026-11-28|Frosinone – Parme|Frosinone ou nul",
+  "res|2026-11-28|Frosinone – Parme|Frosinone gagne et les deux équipes marquent",
+  "res|2026-11-28|Mayence – Union Berlin|Mayence gagne (remboursé si nul)",
+  "res|2026-12-26|Aston Villa – Leeds|Aston Villa marque",
+  "res|2026-12-26|Aston Villa – Leeds|Mi-temps Aston Villa / fin Aston Villa",
+  "res|2026-12-26|Everton – Sunderland|Everton ou nul"
  ],
  "combos": {
   "2026-12-26": {
