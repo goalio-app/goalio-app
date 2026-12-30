@@ -19019,6 +19019,136 @@
     "Andrew Moran",
     "Delano Burgzorg"
    ]
+  },
+  "e67": {
+   "starters": [
+    "Senne Lammens",
+    "Patrick Dorgu",
+    "Harry Maguire",
+    "Luke Shaw",
+    "Noussair Mazraoui",
+    "Youri Tielemans",
+    "Kobbie Mainoo",
+    "Andrey Santos",
+    "Bruno Fernandes",
+    "Bryan Mbeumo",
+    "Marcus Rashford",
+    "Robin Roefs",
+    "Luke O'Nien",
+    "Nordi Mukiele",
+    "Kevin Danso",
+    "Jules Ahoka",
+    "Reinildo Mandava",
+    "Noah Sadiki",
+    "Trai Hume",
+    "Jocelin Ta Bi",
+    "Tymur Tutierov",
+    "Wilson Isidor"
+   ]
+  },
+  "e68": {
+   "starters": [
+    "Lukáš Horníček",
+    "Lewis Miley",
+    "Lewis Hall",
+    "Dan Burn",
+    "Malick Thiaw",
+    "Jacob Murphy",
+    "Joe Willock",
+    "Harvey Barnes",
+    "Jacob Ramsey",
+    "Nico González",
+    "Matias Fernandez-Pardo",
+    "Matz Sels",
+    "Murillo",
+    "Jair Cunha",
+    "Nikola Milenković",
+    "Neco Williams",
+    "Ibrahim Sangaré",
+    "James McAtee",
+    "Luca Netz",
+    "Morgan Gibbs-White",
+    "Dan Ndoye",
+    "Liam Delap"
+   ]
+  },
+  "e66": {
+   "starters": [
+    "Bernd Leno",
+    "Calvin Bassey",
+    "David Affengruber",
+    "Antonee Robinson",
+    "Kenny Tete",
+    "Timothy Castagne",
+    "Sander Berge",
+    "Tom Cairney",
+    "Alex Iwobi",
+    "Shea Charles",
+    "Rodrigo Muniz",
+    "David Raya",
+    "William Saliba",
+    "Gabriel Magalhães",
+    "Piero Hincapié",
+    "Jurriën Timber",
+    "Martin Ødegaard",
+    "Declan Rice",
+    "Bruno Guimarães",
+    "Noni Madueke",
+    "Christos Tzolis",
+    "Kai Havertz"
+   ]
+  },
+  "e64": {
+   "starters": [
+    "Carl Rushworth",
+    "Milan van Ewijk",
+    "Ethan Pinnock",
+    "Bobby Thomas",
+    "Stephen Mfuni",
+    "Matt Grimes",
+    "Jack Rudoni",
+    "Frank Onyeka",
+    "Yann Gboho",
+    "Tatsuhiro Sakamoto",
+    "Brandon Thomas-Asante",
+    "Caoimhín Kelleher",
+    "Michael Kayode",
+    "Kristoffer Ajer",
+    "Sepp van den Berg",
+    "Keane Lewis-Potter",
+    "Vitaly Janelt",
+    "Yehor Yarmoliuk",
+    "Jaidon Anthony",
+    "Mikkel Damsgaard",
+    "Kevin Schade",
+    "Igor Thiago"
+   ]
+  },
+  "e65": {
+   "starters": [
+    "Dean Henderson",
+    "Jaydee Canvot",
+    "Axel Disasi",
+    "Chris Richards",
+    "Anan Khalaili",
+    "Dwight McNeil",
+    "Adam Wharton",
+    "Daichi Kamada",
+    "Darío Osorio",
+    "Yéremy Pino",
+    "Jørgen Strand Larsen",
+    "Djordje Petrović",
+    "Lewis Cook",
+    "Julio Soler",
+    "James Hill",
+    "António Silva",
+    "Ryan Christie",
+    "Tyler Adams",
+    "Justin Kluivert",
+    "Junior Kroupi",
+    "Rayan",
+    "Evanilson"
+   ]
   }
  },
  "montante": {
@@ -23595,7 +23725,7 @@
  },
  "live": {},
  "_sync": {
-  "t": "2026-12-30T17:55Z",
+  "t": "2026-12-30T18:42Z",
   "github": "OK"
  }
 }
