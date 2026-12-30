@@ -23775,9 +23775,122 @@
    }
   ]
  },
- "live": {},
+ "live": {
+  "e64": [
+   {
+    "t": "2026-12-30T20:42Z",
+    "min": 51,
+    "score": "1-2",
+    "why": "Brentford mène grâce à Jaidon Anthony (5e) et un penalty d'Igor Thiago (45e), Jack Rudoni avait égalisé pour Coventry.",
+    "fia": {
+     "t": "Coventry ou Brentford",
+     "o": 1.22
+    },
+    "fun": {
+     "t": "Plus de 4,5 buts",
+     "o": 2.59
+    }
+   }
+  ],
+  "e65": [
+   {
+    "t": "2026-12-30T20:42Z",
+    "min": 47,
+    "score": "0-0",
+    "why": "Toujours 0-0 à Selhurst Park au retour des vestiaires.",
+    "fia": {
+     "t": "Moins de 2,5 buts",
+     "o": 1.23
+    },
+    "fun": {
+     "t": "Plus de 1,5 buts",
+     "o": 2.54
+    }
+   }
+  ],
+  "e66": [
+   {
+    "t": "2026-12-30T20:42Z",
+    "min": 53,
+    "score": "1-2",
+    "why": "Bassey avait ouvert le score pour Fulham (12e), Hincapié (20e) et Tzolis (41e) ont renversé le match pour Arsenal.",
+    "fia": {
+     "t": "Victoire Arsenal",
+     "o": 1.21
+    },
+    "fun": {
+     "t": "Plus de 4,5 buts",
+     "o": 2.86
+    }
+   }
+  ],
+  "e67": [
+   {
+    "t": "2026-12-30T20:42Z",
+    "min": 52,
+    "score": "1-0",
+    "why": "Marcus Rashford a marqué dès la 2e minute pour Manchester United.",
+    "fia": {
+     "t": "Moins de 3,5 buts",
+     "o": 1.22
+    },
+    "fun": {
+     "t": "Plus de 2,5 buts",
+     "o": 2.65
+    }
+   }
+  ],
+  "e68": [
+   {
+    "t": "2026-12-30T20:42Z",
+    "min": 52,
+    "score": "2-1",
+    "why": "Doublé de Harvey Barnes (10e, 20e), Liam Delap a réduit l'écart pour Forest (49e).",
+    "fia": {
+     "t": "Newcastle ou Nottingham Forest",
+     "o": 1.25
+    },
+    "fun": {
+     "t": "Prochain but : Newcastle",
+     "o": 2.52
+    }
+   }
+  ],
+  "e69": [
+   {
+    "t": "2026-12-30T20:42Z",
+    "min": 25,
+    "score": "1-0",
+    "why": "Pau Torres a ouvert le score pour Aston Villa à la 21e minute.",
+    "fia": {
+     "t": "Aston Villa ou Liverpool",
+     "o": 1.31
+    },
+    "fun": {
+     "t": "Plus de 3,5 buts",
+     "o": 2.77
+    }
+   }
+  ],
+  "e70": [
+   {
+    "t": "2026-12-30T20:42Z",
+    "min": 26,
+    "score": "0-0",
+    "why": "Pas encore de but à Portman Road.",
+    "fia": {
+     "t": "Chelsea ou nul",
+     "o": 1.28
+    },
+    "fun": {
+     "t": "Moins de 1,5 buts",
+     "o": 2.66
+    }
+   }
+  ]
+ },
  "_sync": {
-  "t": "2026-12-30T19:46Z",
+  "t": "2026-12-30T20:42Z",
   "github": "OK"
  }
 }
