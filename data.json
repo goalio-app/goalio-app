@@ -23310,7 +23310,7 @@
    },
    {
     "m": "Match nul",
-    "o": 4.0,
+    "o": 4,
     "bk": "Unibet",
     "d": "2026-12-28",
     "src": "sportytrader.com (cotes relevées le 28/12/2026)"
@@ -23373,7 +23373,7 @@
    },
    {
     "m": "Match nul",
-    "o": 4.0,
+    "o": 4,
     "bk": "bet365",
     "d": "2026-12-28",
     "src": "sportytrader.com (cotes relevées le 28/12/2026)"
@@ -23584,7 +23584,7 @@
   "e66": [
    {
     "m": "Victoire Fulham",
-    "o": 6.0,
+    "o": 6,
     "bk": "Unibet",
     "d": "2026-12-29",
     "src": "sportytrader.com (cotes relevées le 29/12/2026)"
@@ -23740,7 +23740,7 @@
    },
    {
     "m": "Match nul",
-    "o": 4.0,
+    "o": 4,
     "bk": "bet365",
     "d": "2026-12-30",
     "src": "sportytrader.com (cotes relevées le 30/12/2026)"
@@ -23870,6 +23870,20 @@
      "t": "Plus de 3,5 buts",
      "o": 2.77
     }
+   },
+   {
+    "t": "2026-12-30T21:42Z",
+    "min": 61,
+    "score": "2-1",
+    "why": "Villa mène 2-1 à dix depuis l’exclusion de Tyrone Mings (40e) : Pau Torres (21e) et McGinn sur penalty (26e), Trey Nyoni a réduit l’écart (45e+8).",
+    "fia": {
+     "t": "Aston Villa ou Liverpool",
+     "o": 1.39
+    },
+    "fun": {
+     "t": "Prochain but : Liverpool",
+     "o": 2.59
+    }
    }
   ],
   "e70": [
@@ -23886,11 +23900,25 @@
      "t": "Moins de 1,5 buts",
      "o": 2.66
     }
+   },
+   {
+    "t": "2026-12-30T21:42Z",
+    "min": 69,
+    "score": "0-2",
+    "why": "Doublé de Moisés Caicedo pour Chelsea, sur deux corners (37e, 50e).",
+    "fia": {
+     "t": "Moins de 3,5 buts",
+     "o": 1.26
+    },
+    "fun": {
+     "t": "Chelsea marque encore",
+     "o": 2.57
+    }
    }
   ]
  },
  "_sync": {
-  "t": "2026-12-30T20:42Z",
+  "t": "2026-12-30T21:42Z",
   "github": "OK"
  }
 }
