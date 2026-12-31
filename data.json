@@ -1,6 +1,6 @@
 {
  "_format": "matches: [id, ligue, coup d'envoi UTC, domicile, exterieur, %dom|null (Sportradar, sinon cotes 1N2 des bookmakers converties en probabilités sans marge, sinon null), %nul|null, %ext|null, affiche 0/1, heure_a_confirmer 0/1, buteurs_seulement 0/1 (1 = match visible uniquement dans l onglet Buteurs, pas dans les pronos) (1 = heure inconnue, coup d envoi mis à 11:00Z du jour en attendant ; remplacer par l heure réelle et retirer le 1 dès qu elle est connue)]. watch: {id: [[joueur, equipe, part_des_buts_equipe]] ou [[joueur, equipe, buts|null, passes|null, matchs]]}. lineups: {id: {\"starters\": [noms des titulaires]}} -> les paris joueurs ne s'affichent qu'une fois les titulaires connus. montante: steps [date, match, pari, cote, resultat null|1|0]. history: [date, match, pari, cote, type fiable|fun|joueur|combine, resultat 1|0]. published: {id: {match, kickoff, fia:[pari,cote,proba], fun:[...]}} pronos figés pour le bilan. changes: {id: [{t: heure ISO UTC, why: une phrase en français avec le fait concret (qui est absent, quelle cote a bougé de X à Y), before: {fia: ancien prono fiable, fun: ancien prono fun}}]} -> historique des pronos modifiés ou confirmés avant le coup d envoi ; le site affiche le dernier sur la carte et tout l historique dans le détail du match. appodds: {id: [{m: libellé EXACT du marché sur le site (voir tools/list_markets.js), o: cote, bk: Winamax|Betclic|Unibet|PMU|Parions Sport|bet365, d: date du relevé AAAA-MM-JJ, src: source}]} -> vraies cotes des applis françaises, relevées sur des sources qui nomment le bookmaker ; jamais estimées.",
- "updated": "2026-12-30T06:17:07Z",
+ "updated": "2026-12-31T06:16:43Z",
  "source": "Sportradar et cotes bookmakers / modèles publics (DRatings, StatsUltra) pour les coupes d'Europe · stats joueurs : ESPN (saison 2026-27)",
  "leagues": {
   "UCL": {
@@ -3746,9 +3746,9 @@
    "2027-01-02T11:30:00Z",
    "Cagliari",
    "Genoa",
-   35.1,
-   31.4,
-   33.5,
+   35.7,
+   31.3,
+   33,
    0,
    0,
    0
@@ -3759,9 +3759,9 @@
    "2027-01-02T14:00:00Z",
    "Fiorentina",
    "Lazio",
-   27.6,
+   27.2,
    24.4,
-   48,
+   48.4,
    0,
    0,
    0
@@ -3772,9 +3772,9 @@
    "2027-01-02T14:00:00Z",
    "Torino",
    "Venise",
-   41.9,
-   28.7,
-   29.4,
+   41.8,
+   28.9,
+   29.3,
    0,
    0,
    0
@@ -3785,9 +3785,9 @@
    "2027-01-02T17:00:00Z",
    "AS Roma",
    "Frosinone",
-   67.8,
-   16.3,
-   15.9,
+   66,
+   16.9,
+   17.1,
    0,
    0,
    0
@@ -3798,9 +3798,9 @@
    "2027-01-02T19:45:00Z",
    "Monza",
    "AC Milan",
-   19.9,
-   24.2,
-   55.9,
+   20.6,
+   24.5,
+   54.9,
    0,
    0,
    0
@@ -3811,9 +3811,9 @@
    "2027-01-02T13:00:00Z",
    "Rayo Vallecano",
    "Atlético Madrid",
-   19.9,
-   23.7,
-   56.4,
+   19.6,
+   23.5,
+   56.9,
    0,
    0,
    0
@@ -3824,9 +3824,9 @@
    "2027-01-02T15:15:00Z",
    "Levante",
    "Valence",
-   37.5,
-   28.1,
-   34.4,
+   36.7,
+   28.2,
+   35.1,
    0,
    0,
    0
@@ -3837,9 +3837,9 @@
    "2027-01-02T17:30:00Z",
    "Real Sociedad",
    "Osasuna",
-   58.3,
-   22.4,
-   19.3,
+   58.6,
+   22.2,
+   19.2,
    0,
    0,
    0
@@ -3850,9 +3850,9 @@
    "2027-01-02T20:00:00Z",
    "Espanyol",
    "FC Barcelone",
-   6.4,
+   6.5,
    10.5,
-   83.1,
+   83,
    1,
    0,
    0
@@ -3863,9 +3863,9 @@
    "2027-01-02T16:00:00Z",
    "Brest",
    "Marseille",
-   35.9,
-   26.8,
-   37.3,
+   36,
+   26.5,
+   37.5,
    0,
    0,
    0
@@ -3876,9 +3876,9 @@
    "2027-01-02T20:00:00Z",
    "Lorient",
    "Auxerre",
-   56,
+   56.3,
    25.2,
-   18.8,
+   18.5,
    0,
    0,
    0
@@ -3889,9 +3889,9 @@
    "2027-01-02T20:00:00Z",
    "Monaco",
    "Nice",
-   48.9,
-   25,
-   26.1,
+   49.1,
+   25.1,
+   25.8,
    0,
    0,
    0
@@ -3902,9 +3902,9 @@
    "2027-01-02T20:00:00Z",
    "Toulouse",
    "Angers",
-   63.9,
-   20.2,
-   15.9,
+   64.8,
+   19.9,
+   15.3,
    0,
    0,
    0
@@ -3915,168 +3915,12 @@
    "2027-01-02T20:00:00Z",
    "Troyes",
    "Rennes",
-   26.8,
+   26.7,
    24.8,
-   48.4,
+   48.5,
    0,
    0,
    0
-  ],
-  [
-   "c165",
-   "CH",
-   "2026-12-29T18:00:00Z",
-   "Wrexham",
-   "Blackburn",
-   53,
-   26,
-   21,
-   0,
-   0,
-   1
-  ],
-  [
-   "c166",
-   "CH",
-   "2026-12-29T20:00:00Z",
-   "Birmingham",
-   "Cardiff",
-   54,
-   22,
-   24,
-   0,
-   0,
-   1
-  ],
-  [
-   "c167",
-   "CH",
-   "2026-12-29T20:15:00Z",
-   "Southampton",
-   "West Ham",
-   32,
-   25,
-   44,
-   0,
-   0,
-   1
-  ],
-  [
-   "c168",
-   "CH",
-   "2026-12-29T19:45:00Z",
-   "Bristol City",
-   "Stoke",
-   29,
-   27,
-   44,
-   0,
-   0,
-   1
-  ],
-  [
-   "c169",
-   "CH",
-   "2026-12-29T19:45:00Z",
-   "Burnley",
-   "Lincoln",
-   48,
-   25,
-   26,
-   0,
-   0,
-   1
-  ],
-  [
-   "c170",
-   "CH",
-   "2026-12-29T19:45:00Z",
-   "Derby County",
-   "Sheffield United",
-   27,
-   28,
-   45,
-   0,
-   0,
-   1
-  ],
-  [
-   "c171",
-   "CH",
-   "2026-12-29T19:45:00Z",
-   "Middlesbrough",
-   "Bolton",
-   62,
-   22,
-   16,
-   0,
-   0,
-   1
-  ],
-  [
-   "c172",
-   "CH",
-   "2026-12-29T19:45:00Z",
-   "Millwall",
-   "Portsmouth",
-   43,
-   29,
-   28,
-   0,
-   0,
-   1
-  ],
-  [
-   "c173",
-   "CH",
-   "2026-12-29T19:45:00Z",
-   "Norwich",
-   "Charlton",
-   64,
-   21,
-   15,
-   0,
-   0,
-   1
-  ],
-  [
-   "c174",
-   "CH",
-   "2026-12-29T19:45:00Z",
-   "Swansea",
-   "QPR",
-   49,
-   26,
-   26,
-   0,
-   0,
-   1
-  ],
-  [
-   "c175",
-   "CH",
-   "2026-12-29T19:45:00Z",
-   "Watford",
-   "Wolverhampton",
-   18,
-   22,
-   59,
-   0,
-   0,
-   1
-  ],
-  [
-   "c176",
-   "CH",
-   "2026-12-29T19:45:00Z",
-   "West Bromwich",
-   "Preston",
-   68,
-   20,
-   11,
-   0,
-   0,
-   1
   ],
   [
    "o12",
@@ -4162,9 +4006,9 @@
    "2027-01-03T14:00:00Z",
    "Le Mans",
    "Lyon",
-   24.3,
-   26.7,
-   49,
+   24.6,
+   26.9,
+   48.5,
    0,
    0,
    0
@@ -4175,9 +4019,9 @@
    "2027-01-03T16:15:00Z",
    "Lille",
    "Strasbourg",
-   48.6,
-   26.7,
-   24.7,
+   49.4,
+   26.6,
+   24,
    0,
    0,
    0
@@ -4188,8 +4032,8 @@
    "2027-01-03T16:15:00Z",
    "Paris FC",
    "Le Havre",
-   71.4,
-   17,
+   71.6,
+   16.8,
    11.6,
    0,
    0,
@@ -4201,8 +4045,8 @@
    "2027-01-03T19:45:00Z",
    "Lens",
    "PSG",
-   19.4,
-   20.5,
+   19.1,
+   20.8,
    60.1,
    1,
    0,
@@ -4214,8 +4058,8 @@
    "2027-01-03T13:00:00Z",
    "Villarreal",
    "Séville",
-   49.9,
-   24.3,
+   49.8,
+   24.4,
    25.8,
    0,
    0,
@@ -4227,9 +4071,9 @@
    "2027-01-03T15:15:00Z",
    "Real Madrid",
    "Getafe",
-   88.9,
-   7.8,
-   3.3,
+   89.8,
+   7.2,
+   3,
    0,
    0,
    0
@@ -4240,9 +4084,9 @@
    "2027-01-03T17:30:00Z",
    "Málaga",
    "Elche",
-   37.7,
-   26.6,
-   35.7,
+   37.4,
+   26.8,
+   35.8,
    0,
    0,
    0
@@ -4253,9 +4097,9 @@
    "2027-01-03T17:30:00Z",
    "Racing Santander",
    "Athletic Bilbao",
-   21.9,
-   22.2,
-   55.9,
+   21.7,
+   22.1,
+   56.2,
    0,
    0,
    0
@@ -4267,8 +4111,8 @@
    "Celta Vigo",
    "Deportivo La Corogne",
    50,
-   26.8,
-   23.2,
+   27,
+   23,
    0,
    0,
    0
@@ -4279,9 +4123,9 @@
    "2027-01-04T20:00:00Z",
    "Betis",
    "Alavés",
-   56.7,
+   57.2,
    22.8,
-   20.5,
+   20,
    0,
    0,
    0
@@ -4292,9 +4136,9 @@
    "2027-01-03T11:30:00Z",
    "Inter",
    "Sassuolo",
-   79,
+   78.7,
    12.6,
-   8.4,
+   8.7,
    0,
    0,
    0
@@ -4318,9 +4162,9 @@
    "2027-01-03T14:00:00Z",
    "Udinese",
    "Atalanta",
-   28.6,
-   25.7,
-   45.7,
+   28.1,
+   25.8,
+   46.1,
    0,
    0,
    0
@@ -4331,9 +4175,9 @@
    "2027-01-03T17:00:00Z",
    "Parme",
    "Naples",
-   13,
-   18.7,
-   68.3,
+   13.2,
+   18.9,
+   67.9,
    0,
    0,
    0
@@ -4344,9 +4188,9 @@
    "2027-01-03T19:45:00Z",
    "Bologne",
    "Juventus",
-   25.2,
-   28.3,
-   46.5,
+   23.8,
+   27.8,
+   48.4,
    0,
    0,
    0
@@ -4500,9 +4344,9 @@
    "2027-01-01T20:00:00Z",
    "Leeds",
    "Everton",
-   53.2,
-   26.2,
-   20.6,
+   52.5,
+   26.6,
+   20.9,
    0,
    0,
    0
@@ -4513,9 +4357,9 @@
    "2027-01-02T12:30:00Z",
    "Brighton",
    "Manchester United",
-   57.1,
-   22.4,
-   20.5,
+   52.1,
+   23.4,
+   24.5,
    0,
    0,
    0
@@ -4526,9 +4370,9 @@
    "2027-01-02T15:00:00Z",
    "Arsenal",
    "Ipswich",
-   81.1,
-   12.2,
-   6.7,
+   83.5,
+   11,
+   5.5,
    0,
    0,
    0
@@ -4539,9 +4383,9 @@
    "2027-01-02T15:00:00Z",
    "Brentford",
    "Crystal Palace",
-   null,
-   null,
-   null,
+   59.6,
+   21.7,
+   18.7,
    0,
    0,
    0
@@ -4552,9 +4396,9 @@
    "2027-01-02T15:00:00Z",
    "Liverpool",
    "Coventry",
-   null,
-   null,
-   null,
+   78.5,
+   12.9,
+   8.6,
    0,
    0,
    0
@@ -4565,9 +4409,9 @@
    "2027-01-02T15:00:00Z",
    "Nottingham Forest",
    "Fulham",
-   null,
-   null,
-   null,
+   50,
+   27,
+   23,
    0,
    0,
    0
@@ -4578,9 +4422,9 @@
    "2027-01-02T15:00:00Z",
    "Sunderland",
    "Hull City",
-   null,
-   null,
-   null,
+   47.5,
+   28.5,
+   24,
    0,
    0,
    0
@@ -4591,10 +4435,36 @@
    "2027-01-02T17:30:00Z",
    "Bournemouth",
    "Aston Villa",
-   null,
-   null,
-   null,
+   41.2,
+   25.8,
+   33,
    0,
+   0,
+   0
+  ],
+  [
+   "e79",
+   "PL",
+   "2027-01-03T14:00:00Z",
+   "Chelsea",
+   "Newcastle",
+   54.5,
+   23,
+   22.5,
+   0,
+   0,
+   0
+  ],
+  [
+   "e80",
+   "PL",
+   "2027-01-03T16:30:00Z",
+   "Manchester City",
+   "Tottenham",
+   56.8,
+   22.7,
+   20.5,
+   1,
    0,
    0
   ]
@@ -11849,338 +11719,6 @@
     12
    ]
   ],
-  "c165": [
-   [
-    "Kieffer Moore",
-    "Wrexham",
-    6,
-    3,
-    23
-   ],
-   [
-    "Benjamin Whiteman",
-    "Wrexham",
-    null,
-    3,
-    22
-   ],
-   [
-    "Andri Gudjohnsen",
-    "Blackburn",
-    11,
-    null,
-    21
-   ],
-   [
-    "Todd Cantwell",
-    "Blackburn",
-    6,
-    null,
-    23
-   ]
-  ],
-  "c166": [
-   [
-    "August Priske",
-    "Birmingham",
-    9,
-    null,
-    19
-   ],
-   [
-    "Liam Millar",
-    "Birmingham",
-    5,
-    4,
-    19
-   ],
-   [
-    "Jack Moylan",
-    "Cardiff",
-    16,
-    3,
-    23
-   ],
-   [
-    "Cian Ashford",
-    "Cardiff",
-    null,
-    6,
-    23
-   ]
-  ],
-  "c167": [
-   [
-    "Cyle Larin",
-    "Southampton",
-    11,
-    null,
-    19
-   ],
-   [
-    "Finn Azaz",
-    "Southampton",
-    6,
-    7,
-    23
-   ],
-   [
-    "Jarrod Bowen",
-    "West Ham",
-    7,
-    7,
-    18
-   ],
-   [
-    "Arne Engels",
-    "West Ham",
-    null,
-    5,
-    22
-   ]
-  ],
-  "c168": [
-   [
-    "Scott Twine",
-    "Bristol City",
-    5,
-    null,
-    19
-   ],
-   [
-    "Rio Cardines",
-    "Bristol City",
-    null,
-    6,
-    21
-   ],
-   [
-    "George Hirst",
-    "Stoke",
-    5,
-    null,
-    22
-   ],
-   [
-    "Jack McGlynn",
-    "Stoke",
-    5,
-    4,
-    19
-   ]
-  ],
-  "c169": [
-   [
-    "Largie Ramazani",
-    "Burnley",
-    6,
-    null,
-    20
-   ],
-   [
-    "Lucas Pires",
-    "Burnley",
-    null,
-    6,
-    18
-   ],
-   [
-    "Recco Hackett-Fairchild",
-    "Lincoln",
-    7,
-    null,
-    21
-   ]
-  ],
-  "c170": [
-   [
-    "Sammie Szmodics",
-    "Derby County",
-    5,
-    null,
-    19
-   ],
-   [
-    "Bobby Clark",
-    "Derby County",
-    4,
-    4,
-    23
-   ],
-   [
-    "Patrick Bamford",
-    "Sheffield United",
-    7,
-    null,
-    17
-   ],
-   [
-    "Sydie Peck",
-    "Sheffield United",
-    6,
-    null,
-    22
-   ]
-  ],
-  "c171": [
-   [
-    "Will Lankshear",
-    "Middlesbrough",
-    16,
-    null,
-    18
-   ],
-   [
-    "Amario Cozier-Duberry",
-    "Middlesbrough",
-    null,
-    7,
-    18
-   ],
-   [
-    "Sam Dalby",
-    "Bolton",
-    7,
-    null,
-    19
-   ],
-   [
-    "Gaizka Larrazabal",
-    "Bolton",
-    null,
-    7,
-    21
-   ]
-  ],
-  "c172": [
-   [
-    "Camiel Neghli",
-    "Millwall",
-    null,
-    4,
-    23
-   ],
-   [
-    "Caleb Taylor",
-    "Millwall",
-    null,
-    3,
-    22
-   ],
-   [
-    "Terry Devlin",
-    "Portsmouth",
-    4,
-    null,
-    22
-   ]
-  ],
-  "c173": [
-   [
-    "Mathias Kvistgaarden",
-    "Norwich",
-    7,
-    6,
-    19
-   ],
-   [
-    "Anthony Musaba",
-    "Norwich",
-    6,
-    3,
-    21
-   ],
-   [
-    "Tyreece Campbell",
-    "Charlton",
-    5,
-    null,
-    23
-   ]
-  ],
-  "c174": [
-   [
-    "Joseph Opoku",
-    "Swansea",
-    6,
-    4,
-    22
-   ],
-   [
-    "Eom Ji-Sung",
-    "Swansea",
-    6,
-    5,
-    19
-   ],
-   [
-    "Richard Kone",
-    "QPR",
-    5,
-    null,
-    18
-   ],
-   [
-    "Ilias Chair",
-    "QPR",
-    5,
-    4,
-    16
-   ]
-  ],
-  "c175": [
-   [
-    "Iker Bravo",
-    "Watford",
-    6,
-    4,
-    23
-   ],
-   [
-    "Adam Armstrong",
-    "Wolverhampton",
-    9,
-    null,
-    21
-   ],
-   [
-    "Fernando López",
-    "Wolverhampton",
-    8,
-    3,
-    22
-   ]
-  ],
-  "c176": [
-   [
-    "Aune Heggebo",
-    "West Bromwich",
-    7,
-    null,
-    21
-   ],
-   [
-    "Jimmy Morgan",
-    "West Bromwich",
-    6,
-    6,
-    23
-   ],
-   [
-    "Isaac Price",
-    "West Bromwich",
-    7,
-    null,
-    16
-   ],
-   [
-    "Alfie Devine",
-    "Preston",
-    5,
-    3,
-    22
-   ]
-  ],
   "o12": [
    [
     "Kevin Nisbet",
@@ -13337,6 +12875,66 @@
     3,
     8,
     14
+   ]
+  ],
+  "e79": [
+   [
+    "Morgan Rogers",
+    "Chelsea",
+    6,
+    2,
+    16
+   ],
+   [
+    "Cole Palmer",
+    "Chelsea",
+    4,
+    3,
+    16
+   ],
+   [
+    "Harvey Barnes",
+    "Newcastle",
+    8,
+    3,
+    17
+   ],
+   [
+    "Jacob Murphy",
+    "Newcastle",
+    null,
+    4,
+    16
+   ]
+  ],
+  "e80": [
+   [
+    "Erling Haaland",
+    "Manchester City",
+    16,
+    null,
+    17
+   ],
+   [
+    "Josko Gvardiol",
+    "Manchester City",
+    null,
+    6,
+    17
+   ],
+   [
+    "James Maddison",
+    "Tottenham",
+    5,
+    null,
+    12
+   ],
+   [
+    "Mohammed Kudus",
+    "Tottenham",
+    null,
+    4,
+    16
    ]
   ]
  },
@@ -16109,32 +15707,6 @@
     "Stassin"
    ]
   },
-  "c132": {
-   "starters": [
-    "Bazunu",
-    "Stephenson",
-    "Forino-Joseph",
-    "Famewo",
-    "Conway",
-    "Simons",
-    "Sheehan",
-    "Gaizka Larrazabal",
-    "Rodrigues",
-    "Iling Junior",
-    "Bair",
-    "Patterson",
-    "Cleworth",
-    "Worrall",
-    "Doyle",
-    "Imray",
-    "Dobson",
-    "Whiteman",
-    "Ekomie",
-    "O'Brien",
-    "Thomason",
-    "Kieffer Moore"
-   ]
-  },
   "s24": {
    "starters": [
     "Mathew Ryan",
@@ -18630,32 +18202,6 @@
     "Kai Havertz"
    ]
   },
-  "c165": {
-   "starters": [
-    "Patterson",
-    "Hyam",
-    "Worrall",
-    "Doyle",
-    "Imray",
-    "Dobson",
-    "Benjamin Whiteman",
-    "Thomason",
-    "Ekomie",
-    "Broadhead",
-    "Kieffer Moore",
-    "Pears",
-    "Beyuku",
-    "Carter",
-    "McLoughlin",
-    "Ribeiro",
-    "Morsy",
-    "Montgomery",
-    "Fevrier",
-    "Baradji",
-    "Afolayan",
-    "Andri Gudjohnsen"
-   ]
-  },
   "e61": {
    "starters": [
     "Konstantinos Tzolakis",
@@ -18732,292 +18278,6 @@
     "Jérémy Doku",
     "Elliot Anderson",
     "Erling Haaland"
-   ]
-  },
-  "c166": {
-   "starters": [
-    "James Beadle",
-    "Dael Fry",
-    "Bright Osayi-Samuel",
-    "Alex Cochrane",
-    "Christoph Klarer",
-    "Demarai Gray",
-    "Jhon Solís",
-    "Jay Stansfield",
-    "Carlos Vicente",
-    "Tomoki Iwata",
-    "August Priske",
-    "Nathan Trott",
-    "Krystian Bielik",
-    "Joel Colwill",
-    "Calum Scanlon",
-    "Joel Bagan",
-    "Rubin Colwill",
-    "Ollie Tanner",
-    "David Turnbull",
-    "Jack Moylan",
-    "Chris Willock",
-    "Yousef Salech"
-   ]
-  },
-  "c167": {
-   "starters": [
-    "Daniel Peretz",
-    "Jack Stephens",
-    "Ryan Manning",
-    "Keven Schlotterbeck",
-    "Zach Abbott",
-    "James Ward-Prowse",
-    "Finn Azaz",
-    "Tom Fellows",
-    "Kuryu Matsuki",
-    "Caspar Jander",
-    "Cyle Larin",
-    "Mads Hermansen",
-    "Airidas Golambeckis",
-    "Ollie Scarles",
-    "Konstantinos Mavropanos",
-    "Morato",
-    "Maxwel Cornet",
-    "Soungoutou Magassa",
-    "Arne Engels",
-    "Tomáš Souček",
-    "Taty Castellanos",
-    "Pablo Felipe"
-   ]
-  },
-  "c168": {
-   "starters": [
-    "Bradley Collins",
-    "Lisav Eissat",
-    "Noah Eile",
-    "George Tanner",
-    "Rob Atkinson",
-    "Joe Williams",
-    "Gibson Yah",
-    "Tomi Horvat",
-    "Jed Wallace",
-    "Jason Knight",
-    "Dom Ballard",
-    "Viktor Johansson",
-    "Luke Graham",
-    "Bosun Lawal",
-    "Ben Wilmot",
-    "Ben Johnson",
-    "Junior Tchamadeu",
-    "Ethan Galbraith",
-    "Jack McGlynn",
-    "Sam Gallagher",
-    "Bae Jun-Ho",
-    "Justin Devenny"
-   ]
-  },
-  "c169": {
-   "starters": [
-    "Max Weiss",
-    "Oliver Sonne",
-    "Connor Roberts",
-    "Igor Julio",
-    "Anel Ahmedhodžić",
-    "Josh Cullen",
-    "Ugo Raghouber",
-    "Josh Laurent",
-    "Largie Ramazani",
-    "Max Alleyne",
-    "Jaydon Banel",
-    "George Wickens",
-    "Sonny Bradley",
-    "Andrei Coubiș",
-    "Tom Hamer",
-    "Adam Reach",
-    "Yunus Konak",
-    "Ivan Varfolomeev",
-    "Dom Jefferies",
-    "Ben House",
-    "Recco Hackett-Fairchild",
-    "Freddie Draper"
-   ]
-  },
-  "c170": {
-   "starters": [
-    "Jacob Widell Zetterström",
-    "Shane Duffy",
-    "Eiran Cashin",
-    "Dion Sanderson",
-    "Joe Ward",
-    "Bobby Clark",
-    "Rhian Brewster",
-    "Oscar Fraulo",
-    "Carlton Morris",
-    "Lars-Jørgen Salvesen",
-    "Sammie Szmodics",
-    "Adam Davies",
-    "Rhys Norrington-Davies",
-    "Hamza Choudhury",
-    "Japhet Tanganga",
-    "Liam Kitching",
-    "Harrison Burrows",
-    "Sydie Peck",
-    "Oliver Arblaster",
-    "Ben Brereton Díaz",
-    "Jordan Ayew",
-    "Patrick Bamford"
-   ]
-  },
-  "c171": {
-   "starters": [
-    "Radek Vítek",
-    "Callum Brittain",
-    "Ashley Phillips",
-    "Adilson Malanda",
-    "Neto Borges",
-    "Max Arfsten",
-    "Sebastian Berhalter",
-    "Aidan Morris",
-    "Tommy Conway",
-    "Amario Cozier-Duberry",
-    "Kyle Joseph",
-    "Jack Bonham",
-    "Lewis Brunt",
-    "Chris Forino",
-    "Max Conway",
-    "Eoin Toal",
-    "Ryan Hardie",
-    "Josh Sheehan",
-    "Atsuki Ito",
-    "Ethan Erhahon",
-    "Luca Stephenson",
-    "Sam Dalby"
-   ]
-  },
-  "c172": {
-   "starters": [
-    "Lukas Jensen",
-    "Mark Sykes",
-    "Jake Cooper",
-    "Tristan Crama",
-    "Alfie Doughty",
-    "Jenson Metcalfe",
-    "Casper De Norre",
-    "Romain Esse",
-    "Luke Cundle",
-    "Camiel Neghli",
-    "Taïryk Arconte",
-    "Ben Killip",
-    "Terry Devlin",
-    "Conor Shaughnessy",
-    "Regan Poole",
-    "Zak Swanson",
-    "Rocco Shein",
-    "Iyad Mohamed",
-    "Abu Kamara",
-    "Odin Bailey",
-    "Eoin Kenny",
-    "Tyrese Shade"
-   ]
-  },
-  "c173": {
-   "starters": [
-    "Daniel Grimshaw",
-    "Jack Stacey",
-    "Harry Darling",
-    "Ruairi McConville",
-    "Darlin Yongwa",
-    "Sam Field",
-    "Jacob Wright",
-    "Paris Maghoma",
-    "Andre Brooks",
-    "Anthony Musaba",
-    "Mathias Kvistgaarden",
-    "Arthur Okonkwo",
-    "Lloyd Jones",
-    "Billy Koumetio",
-    "Josh Edwards",
-    "Kayne Ramsay",
-    "Sonny Carey",
-    "Tyreece Campbell",
-    "Millenic Alli",
-    "Conor Coventry",
-    "Oliver Skipp",
-    "Karlan Grant"
-   ]
-  },
-  "c174": {
-   "starters": [
-    "Lawrence Vigouroux",
-    "Josh Tymon",
-    "Ben Cabango",
-    "Filip Lissah",
-    "Jenson Seelt",
-    "Stephen Eustáquio",
-    "Melker Widell",
-    "Tom Iorpenda",
-    "Joseph Opoku",
-    "Žan Vipotnik",
-    "Eom Ji-Sung",
-    "Pierce Charles",
-    "Kealey Adamson",
-    "Ronnie Edwards",
-    "Liam Morrison",
-    "Boy Kemper",
-    "Jonathan Varane",
-    "Karamoko Dembélé",
-    "Nicolas Madsen",
-    "Glen Kamara",
-    "Isak Alemayehu",
-    "Richard Kone"
-   ]
-  },
-  "c175": {
-   "starters": [
-    "Federico Ravaglia",
-    "Branimir Mlacic",
-    "Mattie Pollock",
-    "Omar Haktab Traoré",
-    "Edo Kayembe",
-    "Edoardo Bove",
-    "Hector Kyprianou",
-    "Martín Payero",
-    "Iker Bravo",
-    "Stephy Mavididi",
-    "Myron Boadu",
-    "José Sá",
-    "Jackson Tchatchoua",
-    "Toti Gomes",
-    "Yerson Mosquera",
-    "Hugo Bueno",
-    "André",
-    "Tommy Doyle",
-    "Mateus Mané",
-    "Fernando López",
-    "Tawanda Chirewa",
-    "Adam Armstrong"
-   ]
-  },
-  "c176": {
-   "starters": [
-    "Max O'Leary",
-    "Callum Styles",
-    "Nathaniel Phillips",
-    "Chris Mepham",
-    "George Campbell",
-    "Mikey Johnston",
-    "Jayson Molumby",
-    "Matthew Crowther",
-    "Harry Whitwell",
-    "Felix Horn Myhre",
-    "Aune Heggebo",
-    "Lee Nicholls",
-    "Andrew Hughes",
-    "Odeluga Offiah",
-    "Lewis Gibson",
-    "Thierry Small",
-    "Jordan Thompson",
-    "Greg Docherty",
-    "Stanley Mills",
-    "Alfie Devine",
-    "Andrew Moran",
-    "Delano Burgzorg"
    ]
   },
   "e67": {
@@ -19408,6 +18668,13 @@
     "Manchester United – Sunderland",
     "Manchester United ou nul",
     1.25,
+    1
+   ],
+   [
+    "2027-01-01",
+    "Leeds – Everton",
+    "Leeds ou nul",
+    1.3,
     null
    ]
   ]
@@ -23196,305 +22463,123 @@
    3.1,
    "fun",
    0
+  ],
+  [
+   "2026-12-30",
+   "Coventry – Brentford",
+   "Brentford marque",
+   1.24,
+   "fiable",
+   1
+  ],
+  [
+   "2026-12-30",
+   "Coventry – Brentford",
+   "Brentford gagne par 2 buts d'écart ou plus",
+   3.31,
+   "fun",
+   1
+  ],
+  [
+   "2026-12-30",
+   "Crystal Palace – Bournemouth",
+   "Bournemouth marque",
+   1.31,
+   "fiable",
+   1
+  ],
+  [
+   "2026-12-30",
+   "Crystal Palace – Bournemouth",
+   "Mi-temps Bournemouth / fin Bournemouth",
+   3.53,
+   "fun",
+   0
+  ],
+  [
+   "2026-12-30",
+   "Fulham – Arsenal",
+   "Arsenal gagne (remboursé si nul)",
+   1.28,
+   "fiable",
+   1
+  ],
+  [
+   "2026-12-30",
+   "Fulham – Arsenal",
+   "Plus de 3,5 buts",
+   3.58,
+   "fun",
+   0
+  ],
+  [
+   "2026-12-30",
+   "Manchester United – Sunderland",
+   "Manchester United ou nul",
+   1.25,
+   "fiable",
+   1
+  ],
+  [
+   "2026-12-30",
+   "Manchester United – Sunderland",
+   "Manchester United gagne sans encaisser",
+   3.01,
+   "fun",
+   1
+  ],
+  [
+   "2026-12-30",
+   "Newcastle – Nottingham Forest",
+   "Moins de 3,5 buts",
+   1.36,
+   "fiable",
+   0
+  ],
+  [
+   "2026-12-30",
+   "Newcastle – Nottingham Forest",
+   "Premier but avant la 15e minute",
+   3.01,
+   "fun",
+   1
+  ],
+  [
+   "2026-12-30",
+   "Aston Villa – Liverpool",
+   "Plus de 1,5 buts",
+   1.34,
+   "fiable",
+   1
+  ],
+  [
+   "2026-12-30",
+   "Aston Villa – Liverpool",
+   "Plus de 3,5 buts",
+   3.34,
+   "fun",
+   1
+  ],
+  [
+   "2026-12-30",
+   "Ipswich – Chelsea",
+   "Chelsea ou nul",
+   1.28,
+   "fiable",
+   1
+  ],
+  [
+   "2026-12-30",
+   "Ipswich – Chelsea",
+   "Chelsea gagne sans encaisser",
+   3.15,
+   "fun",
+   1
   ]
  ],
- "published": {
-  "e64": {
-   "match": "Coventry – Brentford",
-   "kickoff": "2026-12-30T19:30:00.000Z",
-   "fia": [
-    "Brentford marque",
-    1.24,
-    0.831
-   ],
-   "fun": [
-    "Brentford gagne par 2 buts d'écart ou plus",
-    3.31,
-    0.311
-   ]
-  },
-  "e65": {
-   "match": "Crystal Palace – Bournemouth",
-   "kickoff": "2026-12-30T19:30:00.000Z",
-   "fia": [
-    "Bournemouth marque",
-    1.31,
-    0.786
-   ],
-   "fun": [
-    "Mi-temps Bournemouth / fin Bournemouth",
-    3.53,
-    0.292
-   ]
-  },
-  "e66": {
-   "match": "Fulham – Arsenal",
-   "kickoff": "2026-12-30T19:30:00.000Z",
-   "fia": [
-    "Arsenal gagne (remboursé si nul)",
-    1.28,
-    0.805
-   ],
-   "fun": [
-    "Plus de 3,5 buts",
-    3.58,
-    0.288
-   ]
-  },
-  "e67": {
-   "match": "Manchester United – Sunderland",
-   "kickoff": "2026-12-30T19:30:00.000Z",
-   "fia": [
-    "Manchester United ou nul",
-    1.25,
-    0.823
-   ],
-   "fun": [
-    "Manchester United gagne sans encaisser",
-    3.01,
-    0.342
-   ]
-  },
-  "e68": {
-   "match": "Newcastle – Nottingham Forest",
-   "kickoff": "2026-12-30T19:30:00.000Z",
-   "fia": [
-    "Moins de 3,5 buts",
-    1.36,
-    0.755
-   ],
-   "fun": [
-    "Premier but avant la 15e minute",
-    3.01,
-    0.342
-   ]
-  },
-  "e69": {
-   "match": "Aston Villa – Liverpool",
-   "kickoff": "2026-12-30T20:15:00.000Z",
-   "fia": [
-    "Plus de 1,5 buts",
-    1.34,
-    0.769
-   ],
-   "fun": [
-    "Plus de 3,5 buts",
-    3.34,
-    0.308
-   ]
-  },
-  "e70": {
-   "match": "Ipswich – Chelsea",
-   "kickoff": "2026-12-30T20:15:00.000Z",
-   "fia": [
-    "Chelsea ou nul",
-    1.28,
-    0.805
-   ],
-   "fun": [
-    "Chelsea gagne sans encaisser",
-    3.15,
-    0.327
-   ]
-  }
- },
+ "published": {},
  "changes": {},
  "appodds": {
-  "e63": [
-   {
-    "m": "Victoire Everton",
-    "o": 4.9,
-    "bk": "Unibet",
-    "d": "2026-12-28",
-    "src": "sportytrader.com (cotes relevées le 28/12/2026)"
-   },
-   {
-    "m": "Match nul",
-    "o": 4,
-    "bk": "Unibet",
-    "d": "2026-12-28",
-    "src": "sportytrader.com (cotes relevées le 28/12/2026)"
-   },
-   {
-    "m": "Victoire Manchester City",
-    "o": 1.6,
-    "bk": "Unibet",
-    "d": "2026-12-28",
-    "src": "sportytrader.com (cotes relevées le 28/12/2026)"
-   },
-   {
-    "m": "Victoire Everton",
-    "o": 4.85,
-    "bk": "Betclic",
-    "d": "2026-12-28",
-    "src": "sportytrader.com (cotes relevées le 28/12/2026)"
-   },
-   {
-    "m": "Match nul",
-    "o": 4.15,
-    "bk": "Betclic",
-    "d": "2026-12-28",
-    "src": "sportytrader.com (cotes relevées le 28/12/2026)"
-   },
-   {
-    "m": "Victoire Manchester City",
-    "o": 1.58,
-    "bk": "Betclic",
-    "d": "2026-12-28",
-    "src": "sportytrader.com (cotes relevées le 28/12/2026)"
-   },
-   {
-    "m": "Victoire Everton",
-    "o": 4.6,
-    "bk": "Winamax",
-    "d": "2026-12-28",
-    "src": "sportytrader.com (cotes relevées le 28/12/2026)"
-   },
-   {
-    "m": "Match nul",
-    "o": 4.2,
-    "bk": "Winamax",
-    "d": "2026-12-28",
-    "src": "sportytrader.com (cotes relevées le 28/12/2026)"
-   },
-   {
-    "m": "Victoire Manchester City",
-    "o": 1.56,
-    "bk": "Winamax",
-    "d": "2026-12-28",
-    "src": "sportytrader.com (cotes relevées le 28/12/2026)"
-   },
-   {
-    "m": "Victoire Everton",
-    "o": 4.55,
-    "bk": "bet365",
-    "d": "2026-12-28",
-    "src": "sportytrader.com (cotes relevées le 28/12/2026)"
-   },
-   {
-    "m": "Match nul",
-    "o": 4,
-    "bk": "bet365",
-    "d": "2026-12-28",
-    "src": "sportytrader.com (cotes relevées le 28/12/2026)"
-   },
-   {
-    "m": "Victoire Manchester City",
-    "o": 1.55,
-    "bk": "bet365",
-    "d": "2026-12-28",
-    "src": "sportytrader.com (cotes relevées le 28/12/2026)"
-   },
-   {
-    "m": "Moins de 2,5 buts",
-    "o": 2.13,
-    "bk": "Betclic",
-    "d": "2026-12-27",
-    "src": "afrik-foot.com (cotes relevées le 27/12/2026)"
-   }
-  ],
-  "e62": [
-   {
-    "m": "Victoire Brighton",
-    "o": 2.4,
-    "bk": "bet365",
-    "d": "2026-12-28",
-    "src": "squawka.com (cotes bet365 relevées le 28/12/2026)"
-   },
-   {
-    "m": "Moins de 2,5 buts",
-    "o": 2.1,
-    "bk": "bet365",
-    "d": "2026-12-28",
-    "src": "squawka.com (cotes bet365 relevées le 28/12/2026)"
-   }
-  ],
-  "e61": [
-   {
-    "m": "Victoire Hull City",
-    "o": 4.1,
-    "bk": "Unibet",
-    "d": "2026-12-28",
-    "src": "sportytrader.com (cotes relevées le 28/12/2026)"
-   },
-   {
-    "m": "Match nul",
-    "o": 3.4,
-    "bk": "Unibet",
-    "d": "2026-12-28",
-    "src": "sportytrader.com (cotes relevées le 28/12/2026)"
-   },
-   {
-    "m": "Victoire Leeds",
-    "o": 1.78,
-    "bk": "Unibet",
-    "d": "2026-12-28",
-    "src": "sportytrader.com (cotes relevées le 28/12/2026)"
-   },
-   {
-    "m": "Victoire Hull City",
-    "o": 4.25,
-    "bk": "Betclic",
-    "d": "2026-12-28",
-    "src": "sportytrader.com (cotes relevées le 28/12/2026)"
-   },
-   {
-    "m": "Match nul",
-    "o": 3.47,
-    "bk": "Betclic",
-    "d": "2026-12-28",
-    "src": "sportytrader.com (cotes relevées le 28/12/2026)"
-   },
-   {
-    "m": "Victoire Leeds",
-    "o": 1.8,
-    "bk": "Betclic",
-    "d": "2026-12-28",
-    "src": "sportytrader.com (cotes relevées le 28/12/2026)"
-   },
-   {
-    "m": "Victoire Hull City",
-    "o": 4.1,
-    "bk": "Winamax",
-    "d": "2026-12-28",
-    "src": "sportytrader.com (cotes relevées le 28/12/2026)"
-   },
-   {
-    "m": "Match nul",
-    "o": 3.55,
-    "bk": "Winamax",
-    "d": "2026-12-28",
-    "src": "sportytrader.com (cotes relevées le 28/12/2026)"
-   },
-   {
-    "m": "Victoire Leeds",
-    "o": 1.8,
-    "bk": "Winamax",
-    "d": "2026-12-28",
-    "src": "sportytrader.com (cotes relevées le 28/12/2026)"
-   },
-   {
-    "m": "Victoire Hull City",
-    "o": 4.3,
-    "bk": "bet365",
-    "d": "2026-12-28",
-    "src": "sportytrader.com (cotes relevées le 28/12/2026)"
-   },
-   {
-    "m": "Match nul",
-    "o": 3.35,
-    "bk": "bet365",
-    "d": "2026-12-28",
-    "src": "sportytrader.com (cotes relevées le 28/12/2026)"
-   },
-   {
-    "m": "Victoire Leeds",
-    "o": 1.79,
-    "bk": "bet365",
-    "d": "2026-12-28",
-    "src": "sportytrader.com (cotes relevées le 28/12/2026)"
-   }
-  ],
   "e69": [
    {
     "m": "Victoire Aston Villa",
@@ -23775,150 +22860,9 @@
    }
   ]
  },
- "live": {
-  "e64": [
-   {
-    "t": "2026-12-30T20:42Z",
-    "min": 51,
-    "score": "1-2",
-    "why": "Brentford mène grâce à Jaidon Anthony (5e) et un penalty d'Igor Thiago (45e), Jack Rudoni avait égalisé pour Coventry.",
-    "fia": {
-     "t": "Coventry ou Brentford",
-     "o": 1.22
-    },
-    "fun": {
-     "t": "Plus de 4,5 buts",
-     "o": 2.59
-    }
-   }
-  ],
-  "e65": [
-   {
-    "t": "2026-12-30T20:42Z",
-    "min": 47,
-    "score": "0-0",
-    "why": "Toujours 0-0 à Selhurst Park au retour des vestiaires.",
-    "fia": {
-     "t": "Moins de 2,5 buts",
-     "o": 1.23
-    },
-    "fun": {
-     "t": "Plus de 1,5 buts",
-     "o": 2.54
-    }
-   }
-  ],
-  "e66": [
-   {
-    "t": "2026-12-30T20:42Z",
-    "min": 53,
-    "score": "1-2",
-    "why": "Bassey avait ouvert le score pour Fulham (12e), Hincapié (20e) et Tzolis (41e) ont renversé le match pour Arsenal.",
-    "fia": {
-     "t": "Victoire Arsenal",
-     "o": 1.21
-    },
-    "fun": {
-     "t": "Plus de 4,5 buts",
-     "o": 2.86
-    }
-   }
-  ],
-  "e67": [
-   {
-    "t": "2026-12-30T20:42Z",
-    "min": 52,
-    "score": "1-0",
-    "why": "Marcus Rashford a marqué dès la 2e minute pour Manchester United.",
-    "fia": {
-     "t": "Moins de 3,5 buts",
-     "o": 1.22
-    },
-    "fun": {
-     "t": "Plus de 2,5 buts",
-     "o": 2.65
-    }
-   }
-  ],
-  "e68": [
-   {
-    "t": "2026-12-30T20:42Z",
-    "min": 52,
-    "score": "2-1",
-    "why": "Doublé de Harvey Barnes (10e, 20e), Liam Delap a réduit l'écart pour Forest (49e).",
-    "fia": {
-     "t": "Newcastle ou Nottingham Forest",
-     "o": 1.25
-    },
-    "fun": {
-     "t": "Prochain but : Newcastle",
-     "o": 2.52
-    }
-   }
-  ],
-  "e69": [
-   {
-    "t": "2026-12-30T20:42Z",
-    "min": 25,
-    "score": "1-0",
-    "why": "Pau Torres a ouvert le score pour Aston Villa à la 21e minute.",
-    "fia": {
-     "t": "Aston Villa ou Liverpool",
-     "o": 1.31
-    },
-    "fun": {
-     "t": "Plus de 3,5 buts",
-     "o": 2.77
-    }
-   },
-   {
-    "t": "2026-12-30T21:42Z",
-    "min": 61,
-    "score": "2-1",
-    "why": "Villa mène 2-1 à dix depuis l’exclusion de Tyrone Mings (40e) : Pau Torres (21e) et McGinn sur penalty (26e), Trey Nyoni a réduit l’écart (45e+8).",
-    "fia": {
-     "t": "Aston Villa ou Liverpool",
-     "o": 1.39
-    },
-    "fun": {
-     "t": "Prochain but : Liverpool",
-     "o": 2.59
-    }
-   }
-  ],
-  "e70": [
-   {
-    "t": "2026-12-30T20:42Z",
-    "min": 26,
-    "score": "0-0",
-    "why": "Pas encore de but à Portman Road.",
-    "fia": {
-     "t": "Chelsea ou nul",
-     "o": 1.28
-    },
-    "fun": {
-     "t": "Moins de 1,5 buts",
-     "o": 2.66
-    }
-   },
-   {
-    "t": "2026-12-30T21:42Z",
-    "min": 69,
-    "score": "0-2",
-    "why": "Doublé de Moisés Caicedo pour Chelsea, sur deux corners (37e, 50e).",
-    "fia": {
-     "t": "Moins de 3,5 buts",
-     "o": 1.26
-    },
-    "fun": {
-     "t": "Chelsea marque encore",
-     "o": 2.57
-    }
-   }
-  ]
- },
+ "live": {},
  "_sync": {
-  "t": "2026-12-30T21:42Z",
+  "t": "2026-12-31T10:45Z",
   "github": "OK"
  }
 }
